@@ -69,7 +69,7 @@ lago up front api
 
 - Start enjoying your local Lago at https://app.lago.dev
 
-## Update your local copie of the code
+## Update your local copy of the code
 
 ```shell
 git pull --recurse-submodules
