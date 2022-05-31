@@ -64,7 +64,7 @@ Populate the `./api/config/master.key`
 - Start your local environment
 ```shell
 lago up -d db redis traefik
-lago up front api
+lago up front api api-worker api-clock
 ```
 
 - Start enjoying your local Lago at https://app.lago.dev
