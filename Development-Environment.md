@@ -1,5 +1,7 @@
 If you want to have a nice Lago Development Environment, you can follow this guide on how to make it works on your machine.
 
+**NOTE:** This documentation is intended for people willing to contribute to Lago. If you want to try Lago on your local system, we encourage your to look at the [Lago public documentation](https://doc.getlago.com/docs/guide/self-hosting/docker).
+
 ## Requirements
 
 - Git
