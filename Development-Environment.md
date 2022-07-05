@@ -50,6 +50,7 @@ mkcert -cert-file lago.dev.pem -key-file lago.dev-key.pem lago.dev "*.lago.dev"
 127.0.0.1 traefik.lago.dev
 127.0.0.1 api.lago.dev
 127.0.0.1 app.lago.dev
+127.0.0.1 pdf.lago.dev
 ```
 
 - Setup API
@@ -66,7 +67,7 @@ Populate the `./api/config/master.key`
 - Start your local environment
 ```shell
 lago up -d db redis traefik
-lago up front api api-worker api-clock
+lago up front api api-worker api-clock pdf
 ```
 
 - Start enjoying your local Lago at https://app.lago.dev
