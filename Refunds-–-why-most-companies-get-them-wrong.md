@@ -47,7 +47,7 @@ You’ve probably rarely heard of “credit notes”, unless you’ve been confr
 “_A credit note or credit memorandum, is a document that allows you to change an invoice after it has been issued or paid_” (Source : Quickbooks - [Article](https://quickbooks.intuit.com/global/resources/accounting/what-is-a-credit-note/)).
 
 It is an accounting document issued for return goods or invoice adjustments, that can be offset against future purchases or a proper money refund.
-<img width="622" alt="lago-credit-notes" src="https://user-images.githubusercontent.com/24354699/202859763-8265a2fb-ca6f-44d6-ac77-3b3bcb3f777d.png">
+<img width="100%" alt="lago-credit-notes" src="https://user-images.githubusercontent.com/24354699/202859763-8265a2fb-ca6f-44d6-ac77-3b3bcb3f777d.png">
 
 ### Why should you use a credit note to refund your users? 
 
