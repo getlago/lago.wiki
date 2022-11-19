@@ -27,6 +27,8 @@ Another idea is to offer a coupon to your customer, that will be applied on futu
 
 On the accounting side, a coupon is just a discount on future invoices. Coupons are generally used for promotions and marketing purposes, a specific Christmas campaign would be linked to a specific coupon. Therefore the return on investment of such a campaign can be tracked (e.g., increased sales, the quality of new customers that have been attracted etc.).
 
+<img width="100%" alt="Coupons" src="https://user-images.githubusercontent.com/24354699/202860164-316bbf07-8b18-4540-acba-8a2e515bec91.png">
+
 ### You’ll lose precious data
 Sooner or later, you will need to create a 1-1 relation between an invoice item and a refund. Knowing why you’re refunding users, and who, and how much, is as important as knowing who you’re making money from. Maybe it’s a specific geography of customers, or it’s linked to a single product, or one of your sales reps is only signing customers that ask for a refund afterwards. Coupons are often used for frauds as well.
 
