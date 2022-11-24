@@ -15,7 +15,7 @@ In addition, teams will increasingly ‘hack around’ your per-seat pricing in 
 
 Beyond that, expectations have changed too. During the past years, headcounts have grown linearly with the company growth, this is unlikely to come back any time soon, as the wounds of the downturn are still fresh.
 
-## Per-seat pricing limits long term value capture
+## Per-seat pricing limits long term value creation & value capture
 
 Does your product’s impact compound when a critical mass of users has adopted it? Then, per-seat pricing is undermining or cannibalizing your growth, big time.
 
