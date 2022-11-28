@@ -21,6 +21,7 @@ You might then wonder: should we build it in-house? It does not look complex, an
 
 Our team at Lago still has some painful memories of [Qonto](https://qonto.com/)'s internal billing system, that we had to build and maintain. Why was it so painful? In this article, I will provide a high-level view of the technical challenges we faced while implementing hybrid pricing (based on subscription and usage) and what we learned during this journey.
 
+![meme billing](https://uploads-ssl.webflow.com/63569f390f3a7ad4c76d2bd6/6357e460c526ce3bad2ccbcb_62827b2f6fa52239b0db0fa4_Blog%2520Post%2520Image%2520Standalone.png)
 ‍
 
 # TL;DR: Billing is just 100x harder than you think
@@ -94,15 +95,15 @@ Here are some examples:
 
 [Segment's pricing](https://segment.com/pricing/) is based on the number of monthly tracked users. This means that they need to count the distinct number of users each month and reset this value to zero for the next billing period. In order to retrieve the number of unique visitors, they need to apply a 'distinct' function to deduplicate them.
 
-
-
+![Segment 1](https://uploads-ssl.webflow.com/63569f390f3a7ad4c76d2bd6/6357e460c526cecef12ccbcd_626bf9dbb1b8b2d73e264145_carbon%2520(1).png)
+![Segment 2](https://uploads-ssl.webflow.com/63569f390f3a7ad4c76d2bd6/6357e460c526cec7632ccbcc_626bff731bfe1145236ce221_carbon%2520(1).png)
 ‍
 
 [Algolia](https://www.algolia.com/pricing/) tracks the number of API searches per month. This means they need to sum the number of monthly searches for each customer and reset this value to zero for the next billing period.
 
 
-
-‍
+![Algolia 1](https://uploads-ssl.webflow.com/63569f390f3a7ad4c76d2bd6/6357e460c526ce20012ccbd1_626bffa42e754fdff653ef4c_carbon%2520(1).png)
+‍![Algolia 2](https://uploads-ssl.webflow.com/63569f390f3a7ad4c76d2bd6/6357e460c526ce832c2ccbd0_626bff48b94c1a432e3bd871_carbon%2520(1).png)
 
 It becomes even more complex when you start calculating charges based on a timeframe. For instance, [Snowflake](http://www.snowflake.com/) charges for the compute usage of a data warehouse per second. This means that they sum the number of gigabytes or terabytes consumed, multiplied by the number of seconds of compute time.
 
