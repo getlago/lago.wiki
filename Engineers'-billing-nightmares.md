@@ -108,7 +108,7 @@ It becomes even more complex when you start calculating charges based on a timef
 
 Consider the example of a utility company that charges $10 per kilowatt of electricity per hour. The illustration below shows what needs to be modeled and automated by the billing system.
 
-
+![](https://uploads-ssl.webflow.com/63569f390f3a7ad4c76d2bd6/6357e460c526ceef162ccbcf_626aaf92c47134eb367f24e1_usage-based-billing.png)
 ‍
 
 • Hour 1: 10 KW used for 0.5 hour = 5 KW (10 x 0.5)
@@ -153,7 +153,7 @@ Jason Lopez, Controller at Lattice
 # #6 - The labyrinth of taxes and VAT
 Taxes are challenging and depend on multiple dimensions. Taxes depend on what you are selling, your home country and your customer's home country. In the simplest situations, your tax decision tree should look like this:
 
-
+![Tax labyrinths](https://uploads-ssl.webflow.com/63569f390f3a7ad4c76d2bd6/6357e460c526ce62932ccbce_626ab0262943e6674ba69f98_taxes.png)
 ‍
 
 Now, imagine that you sell different types of goods/services to different types of customers in 100+ countries. If you think the logic on paper looks complex, the engineering challenge is tenfold. Engineers need to think of an entire tax logic within the application. This pyramidal logic is based on customers and products, including:
