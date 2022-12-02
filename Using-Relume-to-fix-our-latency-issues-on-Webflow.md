@@ -10,6 +10,7 @@ However, we quickly faced several issues.
 
 ### 1. Latency
 
+
 ![Screenshot 2022-12-01 at 17.43.26.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/eda1e2b1-f11b-4070-b2f5-5e0edba40126/Screenshot_2022-12-01_at_17.43.26.png)
 
 ![Capture d’écran 2022-12-01 à 18.11.19.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/16de475c-d750-49b7-b5c4-925188e21b0a/Capture_decran_2022-12-01_a_18.11.19.png)
@@ -84,7 +85,7 @@ N.B.: Relume is a 5-people team with a huge community, built out from Australia,
 
 We spent the last day adjusting the Relume components, iterating on the copy, and migrating the content from the old website to the new website. 
 
-Webflow “migration” features are awesome to move content from a workspace to another
+Webflow “migration” features are awesome to move content from a workspace to another, more info [here](https://university.webflow.com/lesson/migrate-cms-collection-content-to-another-project).
 
 ![Screenshot 2022-12-01 at 19.04.22.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dd4145be-36b0-410b-a565-99eeeb0b7bc3/Screenshot_2022-12-01_at_19.04.22.png)
 
