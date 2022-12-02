@@ -12,8 +12,6 @@ However, we quickly faced several issues.
 
 <img width="597" alt="Screenshot 2022-12-01 at 17 43 11" src="https://user-images.githubusercontent.com/85290767/205309008-6241a440-a94b-4f97-ae89-c5760b263da7.png">
 
-
-![Capture d’écran 2022-12-01 à 18.11.19.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/16de475c-d750-49b7-b5c4-925188e21b0a/Capture_decran_2022-12-01_a_18.11.19.png)
 <img width="922" alt="Screenshot 2022-12-01 at 17 43 26 (1)" src="https://user-images.githubusercontent.com/85290767/205309096-b7d09027-8a0f-4641-bbd9-2783e7ae392f.png">
 
 
