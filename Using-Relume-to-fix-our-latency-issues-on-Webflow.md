@@ -1,6 +1,9 @@
 As many startups out there, we created our website with Webflow. We want to optimize on “time spent vs output” and therefore started with an off-the-shelf solution. 
 
 Our website is pretty straightforward: a home page focusing on conversion, a blog focusing on SEO, products page explaining our feature set.
+We had serious latency issues with our initial website on Webflow and had to revamp it. It’s easy to spend a ridiculous amount of time and money on the company’s website, so we worked very hard to not fall into that trap. Here is what we’ve managed to do within 3 days. 
+
+Check it out here: [https://www.getlago.com/](https://www.getlago.com/) !
 
 ## Problems
 
@@ -93,3 +96,5 @@ Here is how our website performs on mobile now!
 <img width="1067" alt="Webflow - Performance good" src="https://user-images.githubusercontent.com/85290767/205310240-d549873a-688f-4c56-87c6-237c79cd28ba.png">
 
 I’ve always dreaded working on the company’s website because it can be a very long project, and the ROI is always to be proven. Thanks to Mike’s work and his product mindset (and fantastic problem solving skills), we found a sustainable recipe to build and maintain our website, and make it grow as a “living entity”.
+
+Check it out here: https://www.getlago.com/ !
