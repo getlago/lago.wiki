@@ -10,10 +10,12 @@ However, we quickly faced several issues.
 
 ### 1. Latency
 
+<img width="597" alt="Screenshot 2022-12-01 at 17 43 11" src="https://user-images.githubusercontent.com/85290767/205309008-6241a440-a94b-4f97-ae89-c5760b263da7.png">
 
-![Screenshot 2022-12-01 at 17.43.26.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/eda1e2b1-f11b-4070-b2f5-5e0edba40126/Screenshot_2022-12-01_at_17.43.26.png)
 
 ![Capture d’écran 2022-12-01 à 18.11.19.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/16de475c-d750-49b7-b5c4-925188e21b0a/Capture_decran_2022-12-01_a_18.11.19.png)
+<img width="922" alt="Screenshot 2022-12-01 at 17 43 26 (1)" src="https://user-images.githubusercontent.com/85290767/205309096-b7d09027-8a0f-4641-bbd9-2783e7ae392f.png">
+
 
 The first problem was a major problem. 
 
@@ -23,17 +25,18 @@ On top of this, we might say that Webflow is not ideal for mobile SEO performanc
 
 As we are currently focused on content creation and distribution, this is not a major blocker, but can be one in the future as the company grows. The main issue is that there is no option for render-blocking resources on Webflow, and it seems that [[we are not the only ones complaining about this](https://discourse.webflow.com/t/options-for-render-blocking-resources/168978)](https://discourse.webflow.com/t/options-for-render-blocking-resources/168978). 
 
-As you can see, the website’s performance on mobile are still not ideal (First Contentful Paint and Speed Index are too long), but we cannot do too much about it. 
+As you can see, the website’s performance on mobile is still not ideal (First Contentful Paint and Speed Index are too long), but we cannot do too much about it. 
 
 The performance on the web version are impressive though.
 
-![Screenshot 2022-11-28 at 14.26.39.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7ea7641c-a42b-4683-ac23-82dbabf5cef9/Screenshot_2022-11-28_at_14.26.39.png)
+<img width="949" alt="Webflow - Performance bad" src="https://user-images.githubusercontent.com/85290767/205309788-36960a6f-a2c8-4411-a400-33989def0b76.png">
 
 ### 2. Growing site, growing inconsistencies
 
 Webflow keeps all the unused classes in the main css file, even those that has never been used. As we’re 3 or 4 people collaborating on the website, we quickly had classes everywhere, and everyone was able to change/adapt them. The following meme explains it all 😂
 
-![family-guy-css.gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/958609eb-2484-40c8-b09d-b48f07ca800c/family-guy-css.gif)
+![Webflow - Gif CSS](https://user-images.githubusercontent.com/85290767/205309815-3db5ef05-bc5e-414f-8511-47526f59cacc.gif)
+
 
 On top of that, we weren’t deleting the unused images, so the site was heavier than ever.
 
@@ -56,7 +59,7 @@ By starting from scratch, we ditched latency issues. Problem #1 was solved.
 
 He decided to rebuild the website on Figma first, with reusable components that were easy to maintain. He spent about 1 day to list the current situation, do a quick benchmark of awesome websites, jump on wireframes and choose the final design, after gathering feedback from the team.
 
-![Screenshot 2022-11-28 at 14.41.54.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8a34bc92-26d3-4fa0-8d67-ab711899449d/Screenshot_2022-11-28_at_14.41.54.png)
+<img width="1186" alt="Webflow - Figma" src="https://user-images.githubusercontent.com/85290767/205309875-6d494a81-03dd-412f-8fd7-ef67a70ad42a.png">
 
 A problem remained though, now that we ditched everything, would we have to rebuild a design system, just for the website ? We had one for [[our product](https://www.getlago.com/blog/how-soon-should-you-have-a-design-system)](https://www.getlago.com/blog/how-soon-should-you-have-a-design-system), but we didn’t want to invest as much effort in our website.
 
@@ -73,10 +76,11 @@ It enabled us to have a master file to run all components with dedicated classes
 Every time we need to change a space, a font or a color, we touch this master file, not the page itself. 
 
 We can even add components ad-libitum. Problem #2 was solved.
+<img width="1189" alt="Webflow - Relume 1" src="https://user-images.githubusercontent.com/85290767/205310192-66fdd19f-c413-43d7-9af5-b46948c16088.png">
 
-![Screenshot 2022-11-28 at 14.48.13.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/72462ba5-b188-4e4b-83e9-d9a8ac269b41/Screenshot_2022-11-28_at_14.48.13.png)
 
-![Screenshot 2022-11-28 at 14.48.03.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/eeb6cde4-8ec3-42a1-a560-da19a3324dae/Screenshot_2022-11-28_at_14.48.03.png)
+<img width="1192" alt="Webflow - Relume 2" src="https://user-images.githubusercontent.com/85290767/205310214-669c0f60-ce26-44fa-95d3-072824298a5f.png">
+
 
 N.B.: Relume is a 5-people team with a huge community, built out from Australia, and we've been super impressed by the product and the team so far!
 
@@ -88,7 +92,6 @@ We spent the last day adjusting the Relume components, iterating on the copy, an
 Webflow “migration” features are awesome to move content from a workspace to another, more info [here](https://university.webflow.com/lesson/migrate-cms-collection-content-to-another-project).
 
 Here is how our website performs on mobile now!
-
-![Screenshot 2022-12-01 at 19.04.22.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dd4145be-36b0-410b-a565-99eeeb0b7bc3/Screenshot_2022-12-01_at_19.04.22.png)
+<img width="1067" alt="Webflow - Performance good" src="https://user-images.githubusercontent.com/85290767/205310240-d549873a-688f-4c56-87c6-237c79cd28ba.png">
 
 I’ve always dreaded working on the company’s website because it can be a very long project, and the ROI is always to be proven. Thanks to Mike’s work and his product mindset (and fantastic problem solving skills), we found a sustainable recipe to build and maintain our website, and make it grow as a “living entity”.
