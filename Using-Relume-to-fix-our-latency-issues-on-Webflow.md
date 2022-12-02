@@ -87,6 +87,8 @@ We spent the last day adjusting the Relume components, iterating on the copy, an
 
 Webflow “migration” features are awesome to move content from a workspace to another, more info [here](https://university.webflow.com/lesson/migrate-cms-collection-content-to-another-project).
 
+Here is how our website performs on mobile now!
+
 ![Screenshot 2022-12-01 at 19.04.22.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dd4145be-36b0-410b-a565-99eeeb0b7bc3/Screenshot_2022-12-01_at_19.04.22.png)
 
 I’ve always dreaded working on the company’s website because it can be a very long project, and the ROI is always to be proven. Thanks to Mike’s work and his product mindset (and fantastic problem solving skills), we found a sustainable recipe to build and maintain our website, and make it grow as a “living entity”.
