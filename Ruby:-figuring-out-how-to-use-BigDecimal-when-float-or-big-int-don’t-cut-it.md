@@ -30,13 +30,13 @@ With BigDecimal, we can specify precision and scale in the decimal column (Postg
 ## 1/ Rounding errors and execution time
 
 Float rounding leading to potential errors
-![image (15)](https://user-images.githubusercontent.com/85290767/205498806-656a3e90-8b7e-46b8-a533-e2039f5632a9.png)
+![BigDecimal - Float Rounding](https://user-images.githubusercontent.com/85290767/205499823-5314c346-fbc0-44c6-88a2-14e28ad2c17d.png)
 
 Execution time for a Float calculation
-![image (17)](https://user-images.githubusercontent.com/85290767/205498818-9547847d-5db7-4c13-bd0a-f9420816c104.png)
-
+![BigDecimal - Execution time Float](https://user-images.githubusercontent.com/85290767/205499845-2b11f723-51b3-496e-a2f8-1117d106cc8c.png)
 
 Execution Time for a BigDecimal calculation
+![BigDecimal - Execution time BigDecimal](https://user-images.githubusercontent.com/85290767/205499851-5a21daf3-4276-440d-8c85-bfd61e2a7813.png)
 
 
 ## 2/ Front-End & Back-End coordination
