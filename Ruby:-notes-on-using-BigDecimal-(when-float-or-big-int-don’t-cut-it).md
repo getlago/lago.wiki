@@ -1,4 +1,4 @@
-We’ve recently gone deep down the rabbit hole of “BigDecimal”. 
+We’ve recently gone deep down the rabbit hole of 'BigDecimal'. 
 Although we accumulated decades of experience in Ruby, this was more challenging than we initially thought, because of the few things we discovered along the way (that led to quite a bit of rework!). 
 
 # Why we chose BigDecimal
@@ -6,17 +6,18 @@ Context: We build [Lago](https://github.com/getlago/lago) : open-source metering
 
 ## Our need: 
 
-We handle objects with up to 5 decimals, without transforming them. Why?
+**We handle objects with up to 5 decimals, without transforming them. Why?**
 We need to keep each object as precise as possible, and delay the rounding to 2 decimal places to the last step: when our users choose to display a charge or an invoice in a specific currency, for instance. 
-Why didn’t we just store values in decimal?
+
+**Why didn’t we just store values in decimal?**
 We need to support multiple decimals for complex pricing : e.g. $0,0015 per hour. We want to give the maximum flexibility to our users to fit their pricing needs.
 
 
 ## The potential solutions:
 
-* BigInt: the ‘by default’ option with Ruby doesn’t support decimals, so we ruled it out.
-* Float objects: we hit accuracy limits very quickly as float in Ruby (like in many other languages) can lead to rounding issues, it’s designed for performance and not for precise calculations.
-* BigDecimal: we knew it ranked lower on the performance side, but it seemed to be the only relevant option. Moreover, PostgreSQL provides a Decimal type that is very well integrated with Rails Active Record, which, combined with BigDecimal provides an ‘out-of-the-box’ validation for scale and precision.
+* **BigInt**: the ‘by default’ option with Ruby doesn’t support decimals, so we ruled it out.
+* **Float objects**: we hit accuracy limits very quickly as float in Ruby (like in many other languages) can lead to rounding issues, it’s designed for performance and not for precise calculations.
+* **BigDecimal**: we knew it ranked lower on the performance side, but it seemed to be the only relevant option. Moreover, PostgreSQL provides a Decimal type that is very well integrated with Rails Active Record, which, combined with BigDecimal provides an ‘out-of-the-box’ validation for scale and precision.
 
 Example of a migration:
 With BigDecimal, we can specify precision and scale in the decimal column (PostgreSQL).
