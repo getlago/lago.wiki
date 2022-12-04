@@ -29,7 +29,7 @@ With BigDecimal, we can specify precision and scale in the decimal column (Postg
 
 ## 1/ Rounding errors and execution time
 
-Rounding Floats can lead to errors.
+Float rounding leading to potential errors
 ![image (15)](https://user-images.githubusercontent.com/85290767/205498806-656a3e90-8b7e-46b8-a533-e2039f5632a9.png)
 
 Execution time for a Float calculation
