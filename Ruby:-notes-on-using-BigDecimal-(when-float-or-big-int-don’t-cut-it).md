@@ -37,7 +37,7 @@ Execution time for a Float calculation
 ![BigDecimal - Execution time Float](https://user-images.githubusercontent.com/85290767/205499845-2b11f723-51b3-496e-a2f8-1117d106cc8c.png)
 
 Execution Time for the same calculation, using BigDecimal
-![BigDecimal - Execution time BigDecimal]()
+![BigDecimal - Execution time BigDecimal](https://user-images.githubusercontent.com/4368535/205500284-d7c87553-fabf-4258-b8f2-fac6892b7f0c.png)
 
 
 
