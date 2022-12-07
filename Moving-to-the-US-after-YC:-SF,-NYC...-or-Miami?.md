@@ -54,3 +54,5 @@ Last but not least, I’ve always dreamt of having a dog, and Miami is super dog
 I’m not saying I’ll move there for sure, I’m saying that if an employee, a customer, or an investor think we can’t deliver from there, maybe it wouldn’t have been a good partnership anyway. 
 
 I hope this was useful, let me know what was your decision process to move or not to move!
+
+Anh-Tho
