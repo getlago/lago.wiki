@@ -1,6 +1,9 @@
 “Why aren’t you in San Francisco already? Do you really think you’re gonna build a billion dollar SaaS out of Paris?” 
+
 “Why would you move? Such a waste of your investors’ money, the best engineers are in France.” 
+
 “San Francisco died big time, NYC is the place.”
+
 “Miami? Are you kidding me? It’s just for retirees or influencers! You’re so much better than that, at least, I thought.” 
 
 This is what my inbox looks like as a founder. Multiply this by the infinite number of topics or decisions that need to be made: hiring, launching, pricing, etc. I know I signed up for this, but you wouldn’t believe the number of opinions people have and share with you, whether you asked for them or not. One of the toughest things for a founder is to know when to listen to others, and when to ignore them. 
