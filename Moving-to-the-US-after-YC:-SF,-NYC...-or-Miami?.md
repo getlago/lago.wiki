@@ -39,7 +39,7 @@ I always questioned the reasons to move to the US. There are a litany of example
 
 The US is obviously one of the largest markets for B2B SaaS, so it makes sense to build a go-to-market team locally. It’s possible to sell from Europe, but more complex, as it’s always better to have a US sales team to sell to US companies. 
 
-However, regarding product and engineering talent, I think we have a sizable competitive advantage in Europe: great engineers, who trust our track record with European scale-ups (including a $5B fintech unicorn) and our leadership as founders. This trust is much harder to build in a new country, especially at an earlier stage, and takes several years to really build.
+However, regarding product and engineering talent, I think we have a sizable competitive advantage in Europe: great engineers, who trust our track record with European scale-ups (including a [$5B fintech unicorn](https://techcrunch.com/2022/01/10/business-banking-startup-qonto-raises-552-million-at-5-billion-valuation/)) and our leadership as founders. This trust is much harder to build in a new country, especially at an earlier stage, and takes several years to really build.
 
 ### Conclusion
 If we were a 100% self-serve company, I don’t think it’d be necessary to open a US office anytime soon. When we hire US sales folks, I need to move there, otherwise, we won’t attract the best talent. Hiring company-defining employees at each stage is already a huge challenge - and my main job as a CEO -, so we’d better put all the chances on our side.
