@@ -4,9 +4,7 @@
 
 “Why aren’t you in San Francisco already? Do you really think you’re gonna build a billion dollar SaaS out of Paris?” 
 
-“Why would you move? Such a waste
-
- of your investors’ money, the best engineers are in France.” 
+“Why would you move? Such a waste of your investors’ money, the best engineers are in France.” 
 
 “San Francisco died big time, NYC is the place.”
 
