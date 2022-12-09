@@ -93,4 +93,4 @@ An increasing number of teams are attempting to de-risk their relationship with 
 
 On the billing side, implementing an agnostic solution that can connect to any payment, invoicing or analytics software also allows you to build a strong financial stack.
 
-We have the greatest admiration for Stripe. However, as former customers, we don’t agree with the “rent seeker” approach and closed ecosystem model, which is why we decided to create an open-source billing API. More [our story here](https://www.getlago.com/about-us).
+We have the greatest admiration for Stripe. However, as former customers, we don’t agree with the “rent seeker” approach and closed ecosystem model, which is why we decided to create an open-source billing API. More about [our story here](https://www.getlago.com/about-us).
