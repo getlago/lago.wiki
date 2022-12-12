@@ -1,3 +1,8 @@
+<head>
+    <link rel="canonical" href="https://www.getlago.com/blog/why-billing-systems-are-a-nightmare-for-engineers" />
+</head>
+
+
 _‍"On my first day, I was told: 'Payment will come later, shouldn't be hard right?'_
 
 _I was worried. We were not selling and delivering goods, but SSDs and CPU cores, petabytes and milliseconds, space and time. Instantly, via API. Fungible, at the smallest unit. On all continents. That was the vision._
