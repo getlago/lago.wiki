@@ -1,6 +1,4 @@
-<head>
-    <link rel="canonical" href="https://www.getlago.com/blog/why-billing-systems-are-a-nightmare-for-engineers" />
-</head>
+<link rel="canonical" href="https://www.getlago.com/blog/why-billing-systems-are-a-nightmare-for-engineers" />
 
 
 _‍"On my first day, I was told: 'Payment will come later, shouldn't be hard right?'_
