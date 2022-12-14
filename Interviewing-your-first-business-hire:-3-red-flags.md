@@ -85,3 +85,5 @@ How do others do? They use surveys, polls, interviews, ‘educated guesses’ an
 That’s why A/B testing is great for use cases with a quick feedback loop, such as testing an email subject line or a landing page for an ads campaign, not for the rest. And not for pricing.
 
 Instead, if you need help with your pricing, [feel free to reach out](mailto:hello@getlago.com).
+
+- Anh-Tho
