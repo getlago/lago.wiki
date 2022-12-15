@@ -1,4 +1,3 @@
-Being a founder is hard. I experience this on a daily basis.
 
 And it’s even harder when you don’t master a topic you need to deal with. It’s easy to get impressed by a candidate, or an advisor, who name-drops concepts that look shiny to achieve their goal: sell themselves.
 
