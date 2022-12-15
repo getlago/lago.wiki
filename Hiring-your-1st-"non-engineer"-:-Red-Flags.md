@@ -1,6 +1,8 @@
 I interviewed hundreds of "founding marketer / go-to-market / business" hires, for the previous companies I worked for, or the dozen early-stage startups I invested in, or for Lago, the company I co-founded. 
 
-Here are the most common traps technical founders should not fall into, when they need to interview a "business candidate": the first non-technical person, in charge of supporting the founders around go to market, customer success, finance, etc. In other words, if a candidate or vendor sells one of these topics to you as the solution to a burning issue, in 95% of cases it’s a red flag.
+Here are the most common traps technical founders should not fall into, when they need to interview a "business candidate". The title can vary, but it's generally the first non-technical person, in charge of supporting the founders around go to market, customer success, finance, etc. 
+
+In other words, if a candidate or vendor sells one of these topics to you as the solution to a burning issue, in 95% of cases it’s a red flag.
 
 
 # #1 Their plan is mainly to hire a PR agency
