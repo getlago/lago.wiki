@@ -3,19 +3,19 @@ I interviewed hundreds of "founding marketer / go-to-market / business" hires, f
 Here are the most common traps technical founders should not fall into, when they need to interview a "business candidate": the first non-technical person, in charge of supporting the founders around go to market, customer success, finance, etc. In other words, if a candidate or vendor sells one of these topics to you as the solution to a burning issue, in 95% of cases it’s a red flag.
 
 
-# #1 They want to rely on PR agency to get your startup noticed
+# #1 Their plan is mainly to hire a PR agency
 
 If you’re earlier than series B, and have no idea how to get press exposure, a PR agency alone won’t help. Their retainers usually start at $10k/month, so costs can increase quickly.
 
 PR agencies are usually bad at crafting new angles, iterating on your positioning, and being very proactive. They might help at a later stage to amplify your reach, when you’re established and your messaging is stabilized. But even at this point, you will need 10-20% of a full-time employee to drive them.
 
-If you don’t know where to start: reach out to internal ‘brand and communication leads’ at companies that are in your industry, one or two steps further (if you’re at seed level, learn from someone at a series A startup). They are the ones who actually do the work, and from whom you can learn.
+If you don’t know where to start: reach out to internal ‘brand and communication leads’ at companies that are in your industry, one or two steps further (if you’re at seed level, learn from someone at a series A startup). They are the ones who actually do the work, and from whom you can learn.[Read more here](https://anhtho.substack.com/p/pr-for-startups-is-it-only-for-the)
 
-[Read more here](https://anhtho.substack.com/p/pr-for-startups-is-it-only-for-the)
-
+The point is: at an early stage, your first business hire should be generating attention, page views, PR (if it's a good channel for you) because the approach is creative, not by outsourcing this to an agency. After having worked with the "self-proclaimed best agencies", they might help get your fundraising announcement out on Techcrunch (you actually don't need them for that), but won't help you build the muscle to be consistently featured. 
 ‍
 
-# #2 Attribution: best way to debate models instead of growing the company
+# #2 They want to debate "Attribution"
+
 Some ex-consultants love this topic and want to bring it in, when they join a startup. I’ve worked at McKinsey myself, so I can relate. They can live in a world of concepts and theory, instead of getting down to the nitty-gritty of operational tasks.
 
 What is ‘attribution’?
@@ -31,7 +31,7 @@ The list can go on.
 
 Defining and implementing a custom attribution model takes a lot of debating (debating = time = money) and engineering resources to implement (it’s a data engineering project).
 
-Here’s what I recommend:
+Here’s the early stage mindset to get s*** done you should look for: 
 
 a) Keep your global cost of acquisition (CAC) under control, with a simple ratio: number of new conversions / global acquisition spend.
 
@@ -63,7 +63,10 @@ You don’t have an exact or sophisticated attribution model, and visualization 
 
 ‍
 
-# #3 A/B testing: right move for PhDs, not for startups
+# #3 A/B testing is another thing they want to jump in
+
+A/B testing is fascinating, but it's great for PhDs, not for early-stage startups watching their runway. Why? 
+
 What are the prerequisites for a successful A/B test?
 
 1. A large enough testing sample: basically, you should have your main user base, a testing sample for version A, and a testing sample for version B. If your testing samples aren’t large enough, it’s just not statistically significant. In many cases, companies don’t have a large enough testing sample. I’ve seen vendors selling A/B testing for pricing to seed stage companies.
