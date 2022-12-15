@@ -1,13 +1,10 @@
-
-And it’s even harder when you don’t master a topic you need to deal with. It’s easy to get impressed by a candidate, or an advisor, who name-drops concepts that look shiny to achieve their goal: sell themselves.
-
-It happens with technical candidates who oversell themselves to business founders, and the other way around: technical founders can be fooled by a varnish of knowledge or new concepts.
+I interviewed hundreds of "founding marketer / go-to-market / business" hires, for the previous companies I worked for, or the dozen early-stage startups I invested in, or for Lago, the company I co-founded. 
 
 Here are the most common traps technical founders should not fall into, when they need to interview a "business candidate": the first non-technical person, in charge of supporting the founders around go to market, customer success, finance, etc. In other words, if a candidate or vendor sells one of these topics to you as the solution to a burning issue, in 95% of cases it’s a red flag.
 
-‍
 
-# #1 PR agencies: best way to shorten your runway
+# #1 They want to rely on PR agency to get your startup noticed
+
 If you’re earlier than series B, and have no idea how to get press exposure, a PR agency alone won’t help. Their retainers usually start at $10k/month, so costs can increase quickly.
 
 PR agencies are usually bad at crafting new angles, iterating on your positioning, and being very proactive. They might help at a later stage to amplify your reach, when you’re established and your messaging is stabilized. But even at this point, you will need 10-20% of a full-time employee to drive them.
