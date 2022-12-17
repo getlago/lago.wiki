@@ -1,4 +1,4 @@
-It’s been nearly two years since I co-founded Lago with Raffi (time flies) and I’ve been wanting to share our journey, in a « candid fashion ». (I got quite an overdose of the « overnight success story »!)
+It’s been nearly two years since I co-founded Lago with Raffi (time flies) and I’ve been wanting to share our journey, in a « candid fashion ». I got quite an overdose of the « overnight success story », and hope this can help normalise more « exotic paths ». 
 
 [Lago](https://www.getlago.com/) is finally taking off, after a hard pivot, getting lost, getting [slapped by our own investors](https://www.linkedin.com/posts/anhthochuong_to-be-clear-we-wont-follow-you-for-your-activity-6982713301877063682-hfpE?utm_source=share&utm_medium=member_desktop) (« tough love »), finding our way, lots of sleepless nights or all-nighters. We’re happy, relieved, exhausted, excited, grateful, all this at the same time.
 
@@ -54,4 +54,6 @@ And don’t get me wrong, if the “god of PMF” had come to me two years ago a
 
 So, this is what I think about when I need to push through. I am at the right place, because it minimizes future regrets. 
 
-What do you think about when you need to push through?
+It’s a very personal journey and my intent isn’t to « prescribe » anything, but to share and maybe help normalise mental health discussions. 
+
+What do you think about when you need to push through, and no one (seemingly) cares? How have you coped with « being the underdog », has it been a challenge at all?
