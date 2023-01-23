@@ -51,6 +51,7 @@ mkcert -cert-file lago.dev.pem -key-file lago.dev-key.pem lago.dev "*.lago.dev"
 127.0.0.1 api.lago.dev
 127.0.0.1 app.lago.dev
 127.0.0.1 pdf.lago.dev
+127.0.0.1 license.lago.dev
 ```
 
 - Setup API
