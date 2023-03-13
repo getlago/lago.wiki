@@ -21,7 +21,7 @@ With this day finishing nine hours earlier in the French time zone, that might t
 
 ## Double counting or missing consumption when the time zone changes
 Then comes more tedious edge cases that can have considerable impact on billing and the end user’s experience. 
-Managing the boundaries of a billing period when a customer or an organization changes their timezone is one of them. For example, let’s say a customer had an active subscription, whose timezone is UTC, and for which the billing frequency is “monthly”. In February, we must take into account all the events that can impact their billing (e.g., additional consumption) that occurred between `February 1, 2023, at 00:00:00 UTC` and `February 28, 2023, at 23:59:59 UTC`.
+Managing the boundaries of a billing period when a customer or an organization changes their timezone is one of them. For example, let’s say a customer had an active subscription, whose timezone is UTC, and for which the billing frequency is “monthly”. In February, we must take into account all the events that can impact their billing (e.g., additional consumption) that occurred between February 1, 2023, at 00:00:00 UTC and February 28, 2023, at 23:59:59 UTC.
 If on February 15, this customer changes their time zone to Tokyo time (UTC+9) within our product, the "new billing period" that will be calculated will run from `January 31, 2023, at 14:00:00 UTC` to `February 28, 2023, at 13:59:59 UTC`.
 The risk is that events received between `January 31, 2023, at 14:00:00 UTC` and `February 1, 2023, at 00:00:00 UTC` will be charged twice, once for January UTC and again for February UTC+9.
 Therefore, we need to "realign" the start of the period to February 1, 2023, at 00:00:00 UTC.
