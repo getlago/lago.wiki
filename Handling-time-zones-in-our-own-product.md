@@ -79,7 +79,7 @@ curl --location --request PUT "$LAGO_URL/api/v1/organizations" \\
       "city": "city125",
       "legal_name": null,
       "legal_number": null,
-      **"timezone": "Europe/Paris",** //Changes billing record to your organization timezone
+      "timezone": "Europe/Paris", //Changes billing record to your organization timezone
       "billing_configuration": {
         "invoice_footer": "footer custom",
         "invoice_grace_period": 3,
@@ -105,7 +105,7 @@ curl --location --request POST "$LAGO_URL/api/v1/customers" \\
       "address_line1": "5230 Penfield Ave",
       "address_line2": null,
       "city": "Woodland Hills",
-      **"timezone": "America/Los_Angeles",** //Overwrite the value per customer
+      "timezone": "America/Los_Angeles", //Overwrite the value per customer
       "url": "<http://hooli.com>",
       "zipcode": "91364",
       "billing_configuration": {
