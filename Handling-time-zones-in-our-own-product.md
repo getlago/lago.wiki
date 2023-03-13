@@ -58,56 +58,58 @@ This means that instead of wondering "who should I bill today?", the real questi
 # The result
 
 By default, Lago is ingesting usage and invoicing customers based on the system-wide UTC. However, you can decide to change the value at your organization level to make sure that every single customer is billed based on your timezone.
-LAGO_URL="<https://api.getlago.com>"
-API_KEY="__YOUR_API_KEY__"
 
-curl --location --request PUT "$LAGO_URL/api/v1/organizations" \\
-  --header "Authorization: Bearer $API_KEY" \\
-  --header 'Content-Type: application/json' \\
-  --data-raw '{
-    "organization": {
-      "name": "Name1",
-      "webhook_url": "<https://test-example.example>",
-      "country": "CZ",
-      "address_line1": "address1",
-      "address_line2": null,
-      "state": "state1",
-      "zipcode": "10000",
-      "email": "org@email.com",
-      "city": "city125",
-      "legal_name": null,
-      "legal_number": null,
-      **"timezone": "Europe/Paris",** //Changes billing record to your organization timezone
-      "billing_configuration": {
-        "invoice_footer": "footer custom",
-        "invoice_grace_period": 3,
-        "vat_rate": 15.0
-      }
-    }
-  }'
+`LAGO_URL="<https://api.getlago.com>"`
+`API_KEY="__YOUR_API_KEY__"`
+
+`curl --location --request PUT "$LAGO_URL/api/v1/organizations" \\`
+  `--header "Authorization: Bearer $API_KEY" \\`
+  `--header 'Content-Type: application/json' \\`
+  `--data-raw '{`
+    `"organization": {`
+      `"name": "Name1",`
+      `"webhook_url": "<https://test-example.example>",`
+      `"country": "CZ",`
+      `"address_line1": "address1",`
+      `"address_line2": null,`
+      `"state": "state1",`
+      `"zipcode": "10000",`
+      `"email": "org@email.com",`
+      `"city": "city125",`
+      `"legal_name": null,`
+      `"legal_number": null,`
+      `**"timezone": "Europe/Paris",** //Changes billing record to your organization timezone`
+      `"billing_configuration": {`
+        `"invoice_footer": "footer custom",`
+        `"invoice_grace_period": 3,`
+        `"vat_rate": 15.0`
+      `}`
+    `}`
+  `}'`
 
 In addition to this, you can decide to overwrite this value per customer. The entire billing engine will then follow the exact time zone sets at a customer level. Usage ingestion, expiry dates and invoicing will be triggered based on the timezone of your customer.
-LAGO_URL="<https://api.getlago.com>"
-API_KEY="__YOUR_API_KEY__"
 
-curl --location --request POST "$LAGO_URL/api/v1/customers" \\
-  --header "Authorization: Bearer $API_KEY" \\
-  --header 'Content-Type: application/json' \\
-  --data-raw '{
-    "customer": {
-      "external_id": "5eb02857-a71e-4ea2-bcf9-57d3a41bc6ba",
-      "address_line1": "5230 Penfield Ave",
-      "address_line2": null,
-      "city": "Woodland Hills",
-      **"timezone": "America/Los_Angeles",** //Overwrite the value per customer
-      "url": "<http://hooli.com>",
-      "zipcode": "91364",
-      "billing_configuration": {
-        "payment_provider": "stripe",
-        "provider_customer_id": "cus_12345",
-      }
-    }
-  }'
+`LAGO_URL="<https://api.getlago.com>"`
+`API_KEY="__YOUR_API_KEY__"`
+
+`curl --location --request POST "$LAGO_URL/api/v1/customers" \\`
+  `--header "Authorization: Bearer $API_KEY" \\`
+  `--header 'Content-Type: application/json' \\`
+  `--data-raw '{`
+    `"customer": {`
+      `"external_id": "5eb02857-a71e-4ea2-bcf9-57d3a41bc6ba",`
+      `"address_line1": "5230 Penfield Ave",`
+      `"address_line2": null,`
+      `"city": "Woodland Hills",`
+      `**"timezone": "America/Los_Angeles",** //Overwrite the value per customer`
+      `"url": "<http://hooli.com>",`
+      `"zipcode": "91364",`
+      `"billing_configuration": {`
+        `"payment_provider": "stripe",`
+        `"provider_customer_id": "cus_12345",`
+      `}`
+    `}`
+  `}'`
 
 This translates the entire billing logic to follow your customer’s timezone.
 If this seems very simple within [Lago](https://github.com/getlago/lago), it’s on purpose: we worked hard to abstract the time zone logic, so that you don’t even have to think about it!
