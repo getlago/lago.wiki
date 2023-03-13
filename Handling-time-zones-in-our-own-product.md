@@ -22,11 +22,11 @@ With this day finishing nine hours earlier in the French time zone, that might t
 ## Double counting or missing consumption when the time zone changes
 Then comes more tedious edge cases that can have considerable impact on billing and the end user’s experience. 
 Managing the boundaries of a billing period when a customer or an organization changes their timezone is one of them. For example, let’s say a customer had an active subscription, whose timezone is UTC, and for which the billing frequency is “monthly”. In February, we must take into account all the events that can impact their billing (e.g., additional consumption) that occurred between February 1, 2023, at 00:00:00 UTC and February 28, 2023, at 23:59:59 UTC.
-If on February 15, this customer changes their time zone to Tokyo time (UTC+9) within our product, the "new billing period" that will be calculated will run from January 31, 2023, at 14:00:00 UTC to February 28, 2023, at 13:59:59 UTC.
-The risk is that events received between January 31, 2023, at 14:00:00 UTC and February 1, 2023, at 00:00:00 UTC will be charged twice, once for January UTC and again for February UTC+9.
+If on February 15, this customer changes their time zone to Tokyo time (UTC+9) within our product, the "new billing period" that will be calculated will run from `January 31, 2023, at 14:00:00 UTC` to `February 28, 2023, at 13:59:59 UTC`.
+The risk is that events received between `January 31, 2023, at 14:00:00 UTC` and `February 1, 2023, at 00:00:00 UTC` will be charged twice, once for January UTC and again for February UTC+9.
 Therefore, we need to "realign" the start of the period to February 1, 2023, at 00:00:00 UTC.
-If, instead of changing to Tokyo time, the customer switches to Los Angeles time (UTC-8), the "new billing period" will run from February 1, 2023, at 08:00:00 UTC to March 1, 2023, at 07:59:59 UTC.
-In that case, we need to "realign" the start of the period to January 31, 2023, at 13:59:59 UTC.
+If, instead of changing to Tokyo time, the customer switches to Los Angeles time (UTC-8), the "new billing period" will run from `February 1, 2023, at 08:00:00 UTC` to `March 1, 2023, at 07:59:59 UTC`.
+In that case, we need to "realign" the start of the period to `January 31, 2023, at 13:59:59 UTC`.
 
 # Our learnings along the way
 
@@ -50,7 +50,7 @@ If I had to summarize our approach:
 * To manage time zones, we should not handle data in the "date" format (without the time information) because a date only makes sense in a particular time zone. This impacts things like usage limits for coupons, or the start and end of a subscription.
 * For certain objects, such as invoices, we need a blocked "accounting date" because it is displayed in a document. We have decided to always define it in the timezone applicable to the customer.
 Automatic tasks should be processed on an hourly basis, never on a daily basis, because some elements might have “switched” day depending on the time zone, and that impacts billing. 
-This means that instead of wondering "who should I bill today?", the real question is "what are the subscriptions for which we are currently on YYYY-MM-DD?" And safeguards need to be added to avoid billing the same subscription multiple times.
+This means that instead of wondering "who should I bill today?", the real question is "what are the subscriptions for which we are currently on `YYYY-MM-DD`?" And safeguards need to be added to avoid billing the same subscription multiple times.
 * Postgres (our database) is very helpful for managing time zones, particularly thanks to the [AT TIME ZONE](https://www.postgresql.org/docs/15/functions-datetime.html#FUNCTIONS-DATETIME-ZONECONVERT) operator.
 * There are many different time zones, depending on the offset from the GMT reference, daylight saving time, and other fun subtleties (for example, some zones in Asia/Oceania have offsets set on quarter-hours). We use a simplified list of 134 zones ([source](https://api.rubyonrails.org/classes/ActiveSupport/TimeZone.html)).
 * And another fun fact (We had a lot of fun!): Time Zones often have a "friendly name" in the format `Continent/City|Island` except for UTC and... GMT+12, which only covers two uninhabited American islands :D
