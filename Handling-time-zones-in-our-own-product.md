@@ -53,7 +53,7 @@ Automatic tasks should be processed on an hourly basis, never on a daily basis, 
 This means that instead of wondering "who should I bill today?", the real question is "what are the subscriptions for which we are currently on YYYY-MM-DD?" And safeguards need to be added to avoid billing the same subscription multiple times.
 * Postgres (our database) is very helpful for managing time zones, particularly thanks to the [AT TIME ZONE](https://www.postgresql.org/docs/15/functions-datetime.html#FUNCTIONS-DATETIME-ZONECONVERT) operator.
 * There are many different time zones, depending on the offset from the GMT reference, daylight saving time, and other fun subtleties (for example, some zones in Asia/Oceania have offsets set on quarter-hours). We use a simplified list of 134 zones ([source](https://api.rubyonrails.org/classes/ActiveSupport/TimeZone.html)).
-* And another fun fact (We had a lot of fun!): Time Zones often have a "friendly name" in the format Continent/City|Island except for UTC and... GMT+12, which only covers two uninhabited American islands :D
+* And another fun fact (We had a lot of fun!): Time Zones often have a "friendly name" in the format `Continent/City|Island` except for UTC and... GMT+12, which only covers two uninhabited American islands :D
 
 # The result
 
