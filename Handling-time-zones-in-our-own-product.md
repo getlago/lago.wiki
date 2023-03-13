@@ -59,33 +59,36 @@ This means that instead of wondering "who should I bill today?", the real questi
 
 By default, Lago is ingesting usage and invoicing customers based on the system-wide UTC. However, you can decide to change the value at your organization level to make sure that every single customer is billed based on your timezone.
 
-`LAGO_URL="<https://api.getlago.com>"`
-`API_KEY="__YOUR_API_KEY__"`
+```curl
+LAGO_URL="<https://api.getlago.com>"
+API_KEY="__YOUR_API_KEY__"
 
-`curl --location --request PUT "$LAGO_URL/api/v1/organizations" \\`
-  `--header "Authorization: Bearer $API_KEY" \\`
-  `--header 'Content-Type: application/json' \\`
-  `--data-raw '{`
-    `"organization": {`
-      `"name": "Name1",`
-      `"webhook_url": "<https://test-example.example>",`
-      `"country": "CZ",`
-      `"address_line1": "address1",`
-      `"address_line2": null,`
-      `"state": "state1",`
-      `"zipcode": "10000",`
-      `"email": "org@email.com",`
-      `"city": "city125",`
-      `"legal_name": null,`
-      `"legal_number": null,`
-      `**"timezone": "Europe/Paris",** //Changes billing record to your organization timezone`
-      `"billing_configuration": {`
-        `"invoice_footer": "footer custom",`
-        `"invoice_grace_period": 3,`
-        `"vat_rate": 15.0`
-      `}`
-    `}`
-  `}'`
+curl --location --request PUT "$LAGO_URL/api/v1/organizations" \\
+  --header "Authorization: Bearer $API_KEY" \\
+  --header 'Content-Type: application/json' \\
+  --data-raw '{
+    "organization": {
+      "name": "Name1",
+      "webhook_url": "<https://test-example.example>",
+      "country": "CZ",
+      "address_line1": "address1",
+      "address_line2": null,
+      "state": "state1",
+      "zipcode": "10000",
+      "email": "org@email.com",
+      "city": "city125",
+      "legal_name": null,
+      "legal_number": null,
+      **"timezone": "Europe/Paris",** //Changes billing record to your organization timezone
+      "billing_configuration": {
+        "invoice_footer": "footer custom",
+        "invoice_grace_period": 3,
+        "vat_rate": 15.0
+      }
+    }
+  }'
+
+```
 
 In addition to this, you can decide to overwrite this value per customer. The entire billing engine will then follow the exact time zone sets at a customer level. Usage ingestion, expiry dates and invoicing will be triggered based on the timezone of your customer.
 
