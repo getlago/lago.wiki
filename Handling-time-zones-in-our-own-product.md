@@ -59,7 +59,7 @@ This means that instead of wondering "who should I bill today?", the real questi
 
 By default, Lago is ingesting usage and invoicing customers based on the system-wide UTC. However, you can decide to change the value at your organization level to make sure that every single customer is billed based on your timezone.
 
-```curl
+```bash
 LAGO_URL="<https://api.getlago.com>"
 API_KEY="__YOUR_API_KEY__"
 
