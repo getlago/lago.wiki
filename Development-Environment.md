@@ -52,6 +52,7 @@ mkcert -cert-file lago.dev.pem -key-file lago.dev-key.pem lago.dev "*.lago.dev"
 127.0.0.1 app.lago.dev
 127.0.0.1 pdf.lago.dev
 127.0.0.1 license.lago.dev
+127.0.0.1 mail.lago.dev
 ```
 
 - Setup API
@@ -67,7 +68,7 @@ Populate the `./api/config/master.key`
 
 - Start your local environment
 ```shell
-lago up -d db redis traefik
+lago up -d db redis traefik mailhog
 lago up front api api-worker api-clock pdf
 ```
 
