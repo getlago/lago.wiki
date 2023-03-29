@@ -74,6 +74,23 @@ lago up front api api-worker api-clock pdf
 
 - Start enjoying your local Lago at https://app.lago.dev
 
+## Setup license service
+
+1. Follow Readme steps [https://github.com/getlago/lago-license](https://github.com/getlago/lago-license)
+2. Run 
+
+```jsx
+lago exec license sh
+rake db:setup
+rake license:generate['lago',nil]
+```
+
+Copy the result of the last command, this is you license key you’ll use.
+
+1. In your `bashrc` or `zshrc`, add `export LAGO_LICENSE=<THE RESULT COPIED ABOVE>`
+2. `source ~/.zshrc`
+3. and `lago restart api`
+
 ## Update your local copy of the code
 
 ```shell
