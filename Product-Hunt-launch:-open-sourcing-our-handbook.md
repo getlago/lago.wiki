@@ -94,6 +94,9 @@ Last but not least, this is the meme I sent to my friends on D-day, and… it wo
 # Great reads we recommend
 
 - Two useful tweets that gave us a lot of insights from [Enzo Avigo](https://twitter.com/0zne/status/1631278257780801540?s=20) (June) and [[Patricia Bernasconi](https://twitter.com/patbsci/status/1496498995039903747) (Kairn).
+
+- [[9 Tips](https://gamma.app/public/How-to-Launch-on-Product-Hunt-k4jep3gt5kkvujh?mode=doc)](https://gamma.app/public/How-to-Launch-on-Product-Hunt-k4jep3gt5kkvujh?mode=doc) for a successful launch from Gamma.
+
 - [[Article](https://medium.com/inside-hexa/how-to-prepare-a-winning-product-hunt-launch-ft-kairn-2d4ac64de928)](https://medium.com/inside-hexa/how-to-prepare-a-winning-product-hunt-launch-ft-kairn-2d4ac64de928) from Hexa about the Behind the scene before a PH launch.
 - Medium [[article](https://medium.com/@RossCurrie/asking-for-upvotes-on-producthunt-how-to-get-bumped-from-the-daily-top-5-968c187a4891)](https://medium.com/@RossCurrie/asking-for-upvotes-on-producthunt-how-to-get-bumped-from-the-daily-top-5-968c187a4891) about “Asking for Upvotes”
 - Product Hunt [[article](https://www.producthunt.com/stories/let-s-talk-about-spam)](https://www.producthunt.com/stories/let-s-talk-about-spam) about its latest update on algorithm etc.
