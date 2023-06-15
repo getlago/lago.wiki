@@ -5,8 +5,9 @@ While we don’t have a public handbook yet, we decided to share our Product Hun
 Launched on April 4th 2023, Lago has been Product of the Day, of the Week and of the Month, and accumulated more than 1200 votes on Product Hunt.
 
 It was actually our 1st launch, none of us on the team had experience with Product Hunt, so its success was NOT a given!
+<img width="435" alt="Capture d’écran 2023-06-15 à 11 20 12" src="https://github.com/getlago/lago/assets/85290767/5b85bc05-2a64-4ce6-8e5b-30f86e70bb34">
 
-What have we learned from it and how can it help you launch as well?
+**What have we learned from it and how can it help you launch as well?**
 
 # TLDR - 9 serious things to know
 
@@ -92,7 +93,7 @@ Last but not least, this is the meme I sent to my friends on D-day, and… it wo
 
 # Great reads we recommend
 
-- Two useful tweets that gave us a lot of insights from [[Enzo Avigo](https://twitter.com/0zne/status/1631278257780801540?s=20)](https://twitter.com/0zne/status/1631278257780801540?s=20) (June) and [[Patricia Bernasconi](https://twitter.com/patbsci/status/1496498995039903747)](https://twitter.com/patbsci/status/1496498995039903747) (Kairn).
+- Two useful tweets that gave us a lot of insights from [Enzo Avigo](https://twitter.com/0zne/status/1631278257780801540?s=20) (June) and [[Patricia Bernasconi](https://twitter.com/patbsci/status/1496498995039903747) (Kairn).
 - [[Article](https://medium.com/inside-hexa/how-to-prepare-a-winning-product-hunt-launch-ft-kairn-2d4ac64de928)](https://medium.com/inside-hexa/how-to-prepare-a-winning-product-hunt-launch-ft-kairn-2d4ac64de928) from Hexa about the Behind the scene before a PH launch.
 - Medium [[article](https://medium.com/@RossCurrie/asking-for-upvotes-on-producthunt-how-to-get-bumped-from-the-daily-top-5-968c187a4891)](https://medium.com/@RossCurrie/asking-for-upvotes-on-producthunt-how-to-get-bumped-from-the-daily-top-5-968c187a4891) about “Asking for Upvotes”
 - Product Hunt [[article](https://www.producthunt.com/stories/let-s-talk-about-spam)](https://www.producthunt.com/stories/let-s-talk-about-spam) about its latest update on algorithm etc.
