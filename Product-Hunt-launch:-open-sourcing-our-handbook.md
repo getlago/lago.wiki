@@ -45,8 +45,6 @@ What have we learned from it and how can it help you launch as well?
 
 9. **Make it fun!** Launching can be pretty stressful but we loved drafting stories, defining different assets with our mascots, and asked our supporters to adopt a branded profile picture for the day, it ended up being noticed!
 
-![Lago vegeta](https://github.com/getlago/lago/assets/85290767/49a3208f-40cf-4556-97b0-dbf6ca770e05)
-
 
 # The no-BS 'Making of'
 
