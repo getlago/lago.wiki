@@ -21,26 +21,32 @@ What have we learned from it and how can it help you launch as well?
 8. **It takes a village**. Tell the whole company early, keep them informed, and include them in the launch. We asked every team member to fill a list of friends or contacts that would resonate with the launch, so that we’d make sure to reach out. We asked our investors, family and friends to share.
 9. **Make it fun!** Launching can be pretty stressful but we loved drafting stories, defining different assets with our mascots, and asked our supporters to adopt a branded profile picture for the day, it ended up being noticed.
 
-### The no-BS Making of
+### The no-BS 'Making of'
 
 1. The quality of the upvotes counts. Product Hunt will recalibrate the ranking at the end of the day to remove the votes from accounts that were created just before the launch, or votes that are suspected of being from ‘bots’. In the example below, ‘Virtual Assistants by Remotebase’ (#4) has more upvotes than the #3 (Reap Pay).
 
-https://lh3.googleusercontent.com/WxPoGQgotz5Pvr7WnBc_RIO2AV76AFCIjct6rIh-feTECE9wSF04_FxAMs5luHL42bJShljWmOgwYdkbINbVioruJYKDIPcrt5Ot9MqXNbuEAQR-eqSqaewZTnArCmOunDhLPs8FD8WcMU64fvzlGHU
+<img width="615" alt="Capture d’écran 2023-06-15 à 10 35 08" src="https://github.com/getlago/lago/assets/85290767/68aa8b03-0b14-4185-9e7c-34d9bafc6fa5">
 
-1. We actually found the products that launched that day very very cool! When seeing the ‘Virtual Assistant’ launch, our first reaction was ‘We want to try it, looks awesome!’.... Followed by ‘oh my god, we’re doomed!’. We managed to refrain from upvoting and reposting them. For Butternut AI, apparently, Anh-Tho (co-founder) couldn’t [[resist though…](https://www.linkedin.com/posts/anhthochuong_femalefounders-activity-7048713152892465152-G9zI?utm_source=share&utm_medium=member_desktop)](https://www.linkedin.com/posts/anhthochuong_femalefounders-activity-7048713152892465152-G9zI?utm_source=share&utm_medium=member_desktop)
 
-https://lh4.googleusercontent.com/yDxK8c9DXDfwwSU-Er4mUEpnR-hFkY2clpFdNnMSJHVJj3Buor-gItWtKgUUuHG9g3AtgXk_IitDDrlARL6ZNZU2_0mJU5dyaOMU-_T5tfd9gJllE0NOqgpeGRh4QX8eDmj2uV31w6sMAUTFwuPQ7_8
+2. We actually found the products that launched that day very very cool! When seeing the ‘Virtual Assistant’ launch, our first reaction was ‘We want to try it, looks awesome!’.... Followed by ‘oh my god, we’re doomed!’. We managed to refrain from upvoting and reposting them. 
+For Butternut AI, apparently, Anh-Tho (co-founder) couldn’t resist...!
 
-1. A lot of people didn’t get why we ‘dressed up as Dragon Ball Z’. But we got reposted by Product Hunt themselves pre-launch, looks like a few ‘niche’ people understood us
+<img width="312" alt="Capture d’écran 2023-06-15 à 10 35 25" src="https://github.com/getlago/lago/assets/85290767/30e2be15-ccbf-4126-ab7f-0a446bc86edf">
+
+
+3. A lot of people didn’t get why we ‘dressed up as Dragon Ball Z’. But we got reposted by Product Hunt themselves pre-launch, looks like a few ‘niche’ people understood us
+  
+<img width="548" alt="Capture d’écran 2023-06-15 à 10 35 53" src="https://github.com/getlago/lago/assets/85290767/5b5fdc37-c245-45e5-a6d7-5723d492cf79">
     
-    https://lh6.googleusercontent.com/Un2HZqyGM7lsA1eohc2mqeX_QX5jvrfqDajd0sm05W6CrtjHBbIsQM4Lu9_JjpaxXlWjEZvYVv5oUpKoVi_hZkzpgEQHVUwxDDjU8KsbSvdZGDWyDFpTzSAKU6wcvRRHgPt9f2CIpijZySi8Ijc9wVk
-    
-    https://lh4.googleusercontent.com/LI5PknDaXEi0L-dNwSWet2diGq0D9ZL02t4A_VxsdahzcdlbMXViu1aTFr8wr_Vim5plmP4CbYNAs6fVzgf9H_wtth8W5i1Hj5ZsHUFXeklT9wr70jkEic2sRlVwnT3CjF2YYU1D138v3bFodLxQSwQ
-    
-2. We thought only productivity tools or AI tools made it to the top of Product Hunt, and that Mondays were bad for launches (we launched on Monday April 4th). We had no choice because a lot of other teams we knew about were launching on the following days that week, so we decided to go all in anyway!
-3. Last but not least, this is the meme I sent to my friends on D-day, and… it worked! I’m joining Lago full time after summer! Thanks guys for all your support, once again, a meme can take you a long way.
+4. Limiting beliefs. We initially thought only productivity tools or AI tools made it to the top of Product Hunt, and that Mondays were bad for launches (we launched on Monday April 4th). We had no choice because a lot of other teams we knew about were launching on the following days that week, so we decided to go ALL IN anyway!
 
-https://lh5.googleusercontent.com/lVM8TcC13g573pmhJobi_pJoXkZGfVraDQASzZyrbhKzd4T7wGUmmYfNDR5hkxivIArRsDs1rZUdFIa3btdjeProYOdcIyoyR1eOOExkcJhGYsNZgQcpjesvE-zZ00cUcguIaIk77eivrItdOTOoZXs
+
+
+5. Last but not least, this is the meme I sent to my friends on D-day, and… it worked! I’m joining Lago full time after summer! Thanks guys for all your support, once again, a meme can take you a long way.
+
+<img width="294" alt="Capture d’écran 2023-06-15 à 10 36 08" src="https://github.com/getlago/lago/assets/85290767/7bb26847-5cb4-4b99-a557-28ec9e2743d9">
+
+
 
 ### Great reads we recommend
 
