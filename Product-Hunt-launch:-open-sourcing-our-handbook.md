@@ -97,8 +97,8 @@ Last but not least, this is the meme I sent to my friends on D-day, and… it wo
 
 - [9 Tips](https://gamma.app/public/How-to-Launch-on-Product-Hunt-k4jep3gt5kkvujh?mode=doc) for a successful launch from Gamma.
 
-- [Hexa's wrap up](https://medium.com/inside-hexa/how-to-prepare-a-winning-product-hunt-launch-ft-kairn-2d4ac64de928)(
-- [Ross Currie about 'asking for upvotes'](https://medium.com/@RossCurrie/asking-for-upvotes-on-producthunt-how-to-get-bumped-from-the-daily-top-5-968c187a4891)]
+- [Hexa's wrap up](https://medium.com/inside-hexa/how-to-prepare-a-winning-product-hunt-launch-ft-kairn-2d4ac64de928)
+- [Ross Currie about 'asking for upvotes'](https://medium.com/@RossCurrie/asking-for-upvotes-on-producthunt-how-to-get-bumped-from-the-daily-top-5-968c187a4891)
 - [Product Hunt about 'spam'](https://www.producthunt.com/stories/let-s-talk-about-spam)](https://www.producthunt.com/stories/let-s-talk-about-spam)
 
 # Our ready-to-use template to prepare your launch
