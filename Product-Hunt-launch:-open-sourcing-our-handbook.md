@@ -8,7 +8,7 @@ It was actually our 1st launch, none of us on the team had experience with Produ
 
 What have we learned from it and how can it help you launch as well?
 
-### **TLDR - 9 serious things to know**
+# TLDR - 9 serious things to know
 
 1. **Budget a month of preparation**. Start preparing at least four weeks if it’s your first launch. Read best practices, find a hunter, create an account and be active, prepare the visual assets, wording and communication.
 2. **Define what ‘success’ is for your launch**. Go beyond the ‘getting the maximum number of upvotes’ goal. Do you want to get sales leads? Candidates? With whom? Is the Product Hunt audience the right target? In our case we wanted to raise awareness about pricing and billing challenges among product managers, who are the typical audience of Product Hunt.
@@ -21,7 +21,7 @@ What have we learned from it and how can it help you launch as well?
 8. **It takes a village**. Tell the whole company early, keep them informed, and include them in the launch. We asked every team member to fill a list of friends or contacts that would resonate with the launch, so that we’d make sure to reach out. We asked our investors, family and friends to share.
 9. **Make it fun!** Launching can be pretty stressful but we loved drafting stories, defining different assets with our mascots, and asked our supporters to adopt a branded profile picture for the day, it ended up being noticed.
 
-### The no-BS 'Making of'
+# The no-BS 'Making of'
 
 1. The quality of the upvotes counts. Product Hunt will recalibrate the ranking at the end of the day to remove the votes from accounts that were created just before the launch, or votes that are suspected of being from ‘bots’. In the example below, ‘Virtual Assistants by Remotebase’ (#4) has more upvotes than the #3 (Reap Pay).
 
@@ -41,14 +41,13 @@ For Butternut AI, apparently, Anh-Tho (co-founder) couldn’t resist...!
 4. Limiting beliefs. We initially thought only productivity tools or AI tools made it to the top of Product Hunt, and that Mondays were bad for launches (we launched on Monday April 4th). We had no choice because a lot of other teams we knew about were launching on the following days that week, so we decided to go ALL IN anyway!
 
 
-
 5. Last but not least, this is the meme I sent to my friends on D-day, and… it worked! I’m joining Lago full time after summer! Thanks guys for all your support, once again, a meme can take you a long way.
 
 <img width="294" alt="Capture d’écran 2023-06-15 à 10 36 08" src="https://github.com/getlago/lago/assets/85290767/7bb26847-5cb4-4b99-a557-28ec9e2743d9">
 
 
 
-### Great reads we recommend
+# Great reads we recommend
 
 - Two useful tweets that gave us a lot of insights from [[Enzo Avigo](https://twitter.com/0zne/status/1631278257780801540?s=20)](https://twitter.com/0zne/status/1631278257780801540?s=20) (June) and [[Patricia Bernasconi](https://twitter.com/patbsci/status/1496498995039903747)](https://twitter.com/patbsci/status/1496498995039903747) (Kairn).
 - [[Article](https://medium.com/inside-hexa/how-to-prepare-a-winning-product-hunt-launch-ft-kairn-2d4ac64de928)](https://medium.com/inside-hexa/how-to-prepare-a-winning-product-hunt-launch-ft-kairn-2d4ac64de928) from Hexa about the Behind the scene before a PH launch.
@@ -56,6 +55,6 @@ For Butternut AI, apparently, Anh-Tho (co-founder) couldn’t resist...!
 - Product Hunt [[article](https://www.producthunt.com/stories/let-s-talk-about-spam)](https://www.producthunt.com/stories/let-s-talk-about-spam) about its latest update on algorithm etc.
 - [[9 Tips](https://gamma.app/public/How-to-Launch-on-Product-Hunt-k4jep3gt5kkvujh?mode=doc)](https://gamma.app/public/How-to-Launch-on-Product-Hunt-k4jep3gt5kkvujh?mode=doc) for a successful launch from Gamma.
 
-### Our ready-to-use template to prepare your launch
+# Our ready-to-use template to prepare your launch
 
 [https://www.notion.so/getlago/Product-Hunt-Launch-Template-cb34c764373d4295b741ac1743ffbb98?pvs=4](https://www.notion.so/Product-Hunt-Launch-Template-cb34c764373d4295b741ac1743ffbb98?pvs=21)
