@@ -12,7 +12,7 @@ What have we learned from it and how can it help you launch as well?
 
 1. **Budget a month of preparation**. Start preparing at least four weeks if it’s your first launch. Read best practices, find a hunter, create an account and be active, prepare the visual assets, wording and communication.
 
-<img width="350" alt="Capture d’écran 2023-06-15 à 10 53 24" src="https://github.com/getlago/lago/assets/85290767/747573bf-4f93-49a5-938f-c68ab1e91af7">
+<img width="400 alt="Capture d’écran 2023-06-15 à 10 53 24" src="https://github.com/getlago/lago/assets/85290767/747573bf-4f93-49a5-938f-c68ab1e91af7">
 
 2. **Define what ‘success’ is for your launch**. Go beyond the ‘getting the maximum number of upvotes’ goal. Do you want to get sales leads? Candidates? With whom? Is the Product Hunt audience the right target? In our case we wanted to raise awareness about pricing and billing challenges among product managers, who are the typical audience of Product Hunt.
 
