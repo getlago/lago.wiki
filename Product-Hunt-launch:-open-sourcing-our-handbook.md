@@ -35,8 +35,11 @@ For Butternut AI, apparently, Anh-Tho (co-founder) couldn’t resist...!
 
 
 3. A lot of people didn’t get why we ‘dressed up as Dragon Ball Z’. But we got reposted by Product Hunt themselves pre-launch, looks like a few ‘niche’ people understood us
+
+![vegeta-scouter](https://github.com/getlago/lago/assets/85290767/c47260ec-a202-4eb6-87e2-01334bb8a4ef)
   
-<img width="548" alt="Capture d’écran 2023-06-15 à 10 35 53" src="https://github.com/getlago/lago/assets/85290767/5b5fdc37-c245-45e5-a6d7-5723d492cf79">
+<img width="334" alt="Capture d’écran 2023-06-15 à 10 44 18" src="https://github.com/getlago/lago/assets/85290767/dda6b737-b58f-411f-811f-814865ce773e">
+
     
 4. Limiting beliefs. We initially thought only productivity tools or AI tools made it to the top of Product Hunt, and that Mondays were bad for launches (we launched on Monday April 4th). We had no choice because a lot of other teams we knew about were launching on the following days that week, so we decided to go ALL IN anyway!
 
