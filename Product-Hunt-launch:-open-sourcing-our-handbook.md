@@ -12,21 +12,41 @@ What have we learned from it and how can it help you launch as well?
 
 1. **Budget a month of preparation**. Start preparing at least four weeks if it’s your first launch. Read best practices, find a hunter, create an account and be active, prepare the visual assets, wording and communication.
 
+<img width="549" alt="Capture d’écran 2023-06-15 à 10 53 24" src="https://github.com/getlago/lago/assets/85290767/747573bf-4f93-49a5-938f-c68ab1e91af7">
+
 2. **Define what ‘success’ is for your launch**. Go beyond the ‘getting the maximum number of upvotes’ goal. Do you want to get sales leads? Candidates? With whom? Is the Product Hunt audience the right target? In our case we wanted to raise awareness about pricing and billing challenges among product managers, who are the typical audience of Product Hunt.
 
 3. **Create a teaser for your launch**, infos [here](https://help.producthunt.com/en/articles/6684724-how-do-i-create-a-teaser-for-my-launch). It’s a pretty new feature, it enables you to include the link in your website, social banners, and the latest newsletter. It notifies the subscribers when you launch! We had dozens of subscribers pre-launch.
 
-4. **The copy is key**. On your launch page, the words ‘list’ or ‘guide’ will take you out of the front page pretty systematically. When posting on social media about your launch, only include one ‘call to action’ linking to your launch page. Concision, and precision.
+<img width="479" alt="Capture d’écran 2023-06-15 à 10 57 07" src="https://github.com/getlago/lago/assets/85290767/50dd65d5-bc72-43fa-ac6a-97dc2727448b">
 
-5. **Don’t spam**. In your daily life, do cold, non personalized emails work? We’ve been receiving a lot of requests for upvotes from total strangers, we're sure you have too. These don’t work and frankly, it often feels a bit disrespectful of the recipients’ time. Rely on your existing community: Twitter or Linkedin followers, Stargazers, etc. Do the work of personalization, it compounds.
+
+4. **The copy is key**. On your launch page, the words ‘list’ or ‘guide’ will take you out of the front page pretty systematically. When posting on social media about your launch, only include one ‘call to action’ linking to your launch page. Concision, and precision. We reworked this at least 5 times.
+
+<img width="313" alt="Capture d’écran 2023-06-15 à 10 58 16" src="https://github.com/getlago/lago/assets/85290767/df9e6c49-b31d-4b76-bdc6-50fa48167cc6">
+
+
+5. **Don’t spam**. In your daily life, do cold, non personalized emails work? We’ve been receiving a lot of requests for upvotes from total strangers, we're sure you have too. These don’t work and frankly, it often feels a bit disrespectful of the recipients’ time. Rely on your existing community: Twitter or Linkedin followers, Stargazers, etc. **Do the work of personalization, it compounds.**
 
 6. **A day is 24 hours, including launch day**. It’s the ‘number of upvotes per hour’ that counts. Make sure to post and engage all day long, with different messages and contents. We scheduled posts to continue posting at night.
 
+<img width="427" alt="Capture d’écran 2023-06-15 à 10 59 13" src="https://github.com/getlago/lago/assets/85290767/fd554b4c-20f4-4a02-9874-677cacc7f7a3">
+
+
 7. **Comments are king**. Product Hunt values interaction, so having people comment on threads is an absolute must. Answer questions, ask precisions, engage!
 
-8. **It takes a village**. Tell the whole company early, keep them informed, and include them in the launch. We asked every team member to fill a list of friends or contacts that would resonate with the launch, so that we’d make sure to reach out. We asked our investors, family and friends to share.
+<img width="855" alt="Capture d’écran 2023-06-15 à 11 02 13" src="https://github.com/getlago/lago/assets/85290767/2633105d-7a6e-48b0-9e05-79c9c2f62d0c">
 
-9. **Make it fun!** Launching can be pretty stressful but we loved drafting stories, defining different assets with our mascots, and asked our supporters to adopt a branded profile picture for the day, it ended up being noticed.
+
+8. **It takes a village**. Tell the whole company early, keep them informed, and include them in the launch. We asked every team member to fill a list of friends or contacts that would resonate with the launch, so that we’d make sure to reach out. We asked our investors, family and friends to share. Don't they look awesome on this pic?!
+
+<img width="936" alt="Capture d’écran 2023-06-15 à 11 03 24" src="https://github.com/getlago/lago/assets/85290767/dc8a1f65-4027-4111-85a1-827ce4ee8567">
+
+
+9. **Make it fun!** Launching can be pretty stressful but we loved drafting stories, defining different assets with our mascots, and asked our supporters to adopt a branded profile picture for the day, it ended up being noticed!
+
+![Lago vegeta](https://github.com/getlago/lago/assets/85290767/49a3208f-40cf-4556-97b0-dbf6ca770e05)
+
 
 # The no-BS 'Making of'
 
