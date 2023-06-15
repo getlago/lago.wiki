@@ -24,7 +24,7 @@ Infos [here](https://help.producthunt.com/en/articles/6684724-how-do-i-create-a-
 <img width="400" alt="Capture d’écran 2023-06-15 à 10 57 07" src="https://github.com/getlago/lago/assets/85290767/50dd65d5-bc72-43fa-ac6a-97dc2727448b">
 
 
-### 4. The copy is key. 
+### 4. The copy is key
 On your launch page, the words ‘list’ or ‘guide’ will take you out of the front page pretty systematically. When posting on social media about your launch, only include one ‘call to action’ linking to your launch page. Concision, and precision. We reworked this at least 5 times.
 
 <img width="400" alt="Capture d’écran 2023-06-15 à 10 58 16" src="https://github.com/getlago/lago/assets/85290767/df9e6c49-b31d-4b76-bdc6-50fa48167cc6">
