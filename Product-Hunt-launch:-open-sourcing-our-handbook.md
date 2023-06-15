@@ -1,6 +1,4 @@
-# Product Hunt launch: open-sourcing our handbook
-
-Have you ever checked [[Gitlab’s handbook](https://about.gitlab.com/handbook/)](https://about.gitlab.com/handbook/) or [[Posthog’s](https://posthog.com/handbook)](https://posthog.com/handbook)? They might be worth a few MBAs and are freely available.
+Have you ever checked [Gitlab's handbook](https://about.gitlab.com/handbook/)](https://about.gitlab.com/handbook/)() or [[Posthog’s](https://posthog.com/handbook)](https://posthog.com/handbook)? They might be worth a few MBAs and are freely available.
 
 While we don’t have a public handbook yet, we decided to share our Product Hunt internal guide.
 
