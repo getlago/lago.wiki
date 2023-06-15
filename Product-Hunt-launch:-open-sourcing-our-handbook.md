@@ -10,7 +10,8 @@ What have we learned from it and how can it help you launch as well?
 
 # TLDR - 9 serious things to know
 
-### 1. **Budget a month of preparation**. Start preparing at least four weeks if it’s your first launch. Read best practices, find a hunter, create an account and be active, prepare the visual assets, wording and communication.
+### 1.Budget a month of preparation.
+Start preparing at least four weeks if it’s your first launch. Read best practices, find a hunter, create an account and be active, prepare the visual assets, wording and communication.
 
 <img width="400" alt="Capture d’écran 2023-06-15 à 10 53 24" src="https://github.com/getlago/lago/assets/85290767/747573bf-4f93-49a5-938f-c68ab1e91af7">
 
