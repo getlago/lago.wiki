@@ -1,24 +1,25 @@
-Have you ever checked [Gitlab's handbook](https://about.gitlab.com/handbook/)](https://about.gitlab.com/handbook/)() or [[Posthog’s](https://posthog.com/handbook)](https://posthog.com/handbook)? They might be worth a few MBAs and are freely available.
+Have you ever checked [Gitlab's handbook](https://about.gitlab.com/handbook/) or [Posthog's](https://posthog.com/handbook)? They might be worth a few MBAs and are freely available.
 
 While we don’t have a public handbook yet, we decided to share our Product Hunt internal guide.
 
 Launched on April 4th 2023, Lago has been Product of the Day, of the Week and of the Month, and accumulated more than 1200 votes on Product Hunt.
 
-It was actually our 1st launch, none of us on the team had experience with Product Hunt, so its success was not a given!
+It was actually our 1st launch, none of us on the team had experience with Product Hunt, so its success was NOT a given!
 
 What have we learned from it and how can it help you launch as well?
 
 ### **TLDR - 9 serious things to know**
 
-1. Budget a month of preparation. Start preparing at least four weeks if it’s your first launch. Read best practices, find a hunter, create an account and be active, prepare the visual assets, wording and communication.
-2. Define what ‘success’ is for your launch. Go beyond the ‘getting the maximum number of upvotes’ goal. Do you want to get sales leads? Candidates? With whom? Is the Product Hunt audience the right target? In our case we wanted to raise awareness about pricing and billing challenges among product managers, who are the typical audience of Product Hunt.
-3. Create a teaser for your launch (infos [[here](https://help.producthunt.com/en/articles/6684724-how-do-i-create-a-teaser-for-my-launch)](https://help.producthunt.com/en/articles/6684724-how-do-i-create-a-teaser-for-my-launch)). It’s a pretty new feature, it enables you to include the link in your website, social banners, and the latest newsletter. It notifies the subscribers when you launch! We had dozens of subscribers pre-launch.
-4. The copy is key. On your launch page, the words ‘list’ or ‘guide’ will take you out of the front page pretty systematically. When posting on social media about your launch, only include one ‘call to action’ linking to your launch page. Concision, and precision.
-5. Don’t spam. In your daily life, do cold, non personalized emails work? We’ve been receiving a lot of requests for upvotes from total strangers. These don’t work and frankly, it often feels a bit disrespectful of the recipients’ time. Rely on your existing community: Twitter or Linkedin followers, Stargazers, etc. Do the work of personalization, it compounds.
-6. A day is 24 hours, including launch day. It’s the ‘number of upvotes per hour’ that counts. Make sure to post and engage all day long, with different messages and contents. We scheduled posts to continue posting at night.
-7. Comments are king. Product Hunt values interaction, so having people comment on threads is an absolute must. Answer questions, ask precisions, engage!
-8. It takes a village. Tell the whole company early, keep them informed, and include them in the launch. We asked every team member to fill a list of friends or contacts that would resonate with the launch, so that we’d make sure to reach out. We asked our investors, family and friends to share.
-9. Make it fun! Launching can be pretty stressful but we loved drafting stories, defining different assets with our mascots, and asked our supporters to adopt a branded profile picture for the day, it ended up being noticed.
+1. **Budget a month of preparation**. Start preparing at least four weeks if it’s your first launch. Read best practices, find a hunter, create an account and be active, prepare the visual assets, wording and communication.
+2. **Define what ‘success’ is for your launch**. Go beyond the ‘getting the maximum number of upvotes’ goal. Do you want to get sales leads? Candidates? With whom? Is the Product Hunt audience the right target? In our case we wanted to raise awareness about pricing and billing challenges among product managers, who are the typical audience of Product Hunt.
+3. **Create a teaser for your launch**, infos [here](https://help.producthunt.com/en/articles/6684724-how-do-i-create-a-teaser-for-my-launch). It’s a pretty new feature, it enables you to include the link in your website, social banners, and the latest newsletter. It notifies the subscribers when you launch! We had dozens of subscribers pre-launch.
+4. **The copy is key**. On your launch page, the words ‘list’ or ‘guide’ will take you out of the front page pretty systematically. When posting on social media about your launch, only include one ‘call to action’ linking to your launch page. Concision, and precision.
+5. **Don’t spam**. In your daily life, do cold, non personalized emails work? We’ve been receiving a lot of requests for upvotes from total strangers, we're sure you have too. These don’t work and frankly, it often feels a bit disrespectful of the recipients’ time. Rely on your existing community: Twitter or Linkedin followers, Stargazers, etc. Do the work of personalization, it compounds.
+
+6. **A day is 24 hours, including launch day**. It’s the ‘number of upvotes per hour’ that counts. Make sure to post and engage all day long, with different messages and contents. We scheduled posts to continue posting at night.
+7. **Comments are king**. Product Hunt values interaction, so having people comment on threads is an absolute must. Answer questions, ask precisions, engage!
+8. **It takes a village**. Tell the whole company early, keep them informed, and include them in the launch. We asked every team member to fill a list of friends or contacts that would resonate with the launch, so that we’d make sure to reach out. We asked our investors, family and friends to share.
+9. **Make it fun!** Launching can be pretty stressful but we loved drafting stories, defining different assets with our mascots, and asked our supporters to adopt a branded profile picture for the day, it ended up being noticed.
 
 ### The no-BS Making of
 
