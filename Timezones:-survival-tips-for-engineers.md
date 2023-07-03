@@ -5,7 +5,7 @@ The most fascinating thing about this is that there’s a lot of literature on �
 
 We’ve come across this tweet from [Peer](https://twitter.com/peer_rich/status/1621824222417788928) at Cal.com, and the meme by [Daniel](https://twitter.com/daniel_nguyenx) that is just on point.
 
-So here is how we approached time zones at [Lago](http://www.getlago.com/) (we build open-source metering and usage-based billing) and why you might need to think about time zones for your own product too, if you’re addressing a global customer base.
+So here is how we approached and survived time zones at [Lago](http://www.getlago.com/), and why you might need to think about time zones for your own product too, if you’re addressing a global customer base.
 
 Your timezone may not match your customer's. This could lead to discrepancies in usage ingestion, subscriptions, and invoicing, which may not occur on the date you anticipated.
 
