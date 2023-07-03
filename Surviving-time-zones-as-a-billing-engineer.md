@@ -35,7 +35,7 @@ If, instead of changing to Tokyo time, the customer switches to Los Angeles time
 
 In that case, we need to "realign" the start of the period to January 31, 2023, at 13:59:59 UTC.
 
-### Learnings and 'fun facts'
+## Learnings and 'fun facts'
 
 We decided to store dates in UTC (in the ISO 8601 format) because it provides a unique reference and is not sensitive to changes in time or modifications to the organization's or customer's timezone. Dates are only converted to the user's format at the last moment for display. We had considered storing dates in the database along with timezone information, but ultimately it made the recording process much more complicated, raised questions about updates, and introduced significant complexity in date comparisons because the organization's and customer's time zones may not be the same.
 
