@@ -56,4 +56,4 @@ The result
 
 By default, Lago is ingesting usage and invoicing customers based on the system-wide UTC. However, you can decide to change the value at your organization level to make sure that every single customer is billed based on your timezone.
 
-Et voilà !
+Et voilà ! How did you handle timezones within your product? 
