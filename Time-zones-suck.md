@@ -1,4 +1,5 @@
-Time zones suck. There’s a litany of posts advocating for the [“end of Time zones”](https://news.ycombinator.com/item?id=12887007). There are pros and cons but the net is they won’t go anywhere.
+Time zones suck. 
+There’s a litany of posts advocating for the [“end of Time zones”](https://news.ycombinator.com/item?id=12887007). There are pros and cons but the net is they won’t go anywhere.
 
 The most fascinating thing about this is that there’s a lot of literature on “how to work across time zones” but so little on “how to build a product that has to handle timezones”. 
 
@@ -6,12 +7,12 @@ We’ve come across this tweet from [Peer](https://twitter.com/peer_rich/status/
 
 So here is how we approached time zones at [Lago](http://www.getlago.com/) (we build open-source metering and usage-based billing) and why you might need to think about time zones for your own product too, if you’re addressing a global customer base.
 
-Billing and Time Zones: why it matters
+# Billing and Time Zones: why it matters
 Yes. Your timezone may not match your customer's. This could lead to discrepancies in usage ingestion, subscriptions, and invoicing, which may not occur on the date you anticipated.
 
 If your customer doesn’t understand what they’re billed for, it erodes trust and will incur “billing disputes”. 
 
-Expiry dates
+## Expiry dates
 The most telling example is how time zones impact expiry dates. 
 
 Expiry dates can be set for contracts, coupons, or wallets that hold prepaid credits to cover future usage.
@@ -20,7 +21,7 @@ If you’re a company based in Paris, France, and have a customer in San Francis
 
 With this day finishing nine hours earlier in the French time zone, that might trigger a “bad surprise” for the user. That kind of discrepancies can also impact subscriptions (when they start or end) and gaps in your customers’ financial records. 
 
-Double counting or missing consumption when the time zone changes
+## Double counting or missing consumption when the time zone changes
 Then comes more tedious edge cases that can have considerable impact on billing and the end user’s experience. 
 
 Managing the boundaries of a billing period when a customer or an organization changes their timezone is one of them. For example, let’s say a customer had an active subscription, whose timezone is UTC, and for which the billing frequency is “monthly”. In February, we must take into account all the events that can impact their billing (e.g., additional consumption) that occurred between February 1, 2023, at 00:00:00 UTC and February 28, 2023, at 23:59:59 UTC.
@@ -37,15 +38,15 @@ In that case, we need to "realign" the start of the period to January 31, 2023, 
 
 ‍
 
-Our learnings along the way
+# Our learnings along the way
 [Vincent](https://www.getlago.com/blog/the-4-biggest-problems-with-homemade-billing-systems) in our team was the lead on this feature, here are his own words: 
 
-1. What solutions have you considered for "translating" UTC into the end customer's timezone?
+## 1. What solutions have you considered for "translating" UTC into the end customer's timezone?
 In general, it is considered best practice to store dates in a unified and comparable format from one record to another. That's why we decided to store dates in UTC (in the ISO 8601 format) because it provides a unique reference and is not sensitive to changes in time or modifications to the organization's or customer's timezone. Dates are only converted to the user's format at the last moment for display. We had considered storing dates in the database along with timezone information, but ultimately it made the recording process much more complicated, raised questions about updates, and introduced significant complexity in date comparisons because the organization's and customer's time zones may not be the same.
 
 ‍
 
-2. How did you learn or find best practices about this topic?
+## 2. How did you learn or find best practices about this topic?
 To be honest, I’ve scrolled the web to learn as many things as I could, I think Stackoverflow was the best source of info, for instance:
 
 https://stackoverflow.com/questions/33535929/rails-postgres-and-timezone
@@ -53,7 +54,7 @@ https://stackoverflow.com/tags/timezone/info
 3. Did you iterate on the approach? What were your key learnings?
 This is not the first time I have had to deal with this challenge, so I relied heavily on my personal experience and the path was "fairly clear" for me. However, we iterated on the "edge cases" which are numerous with this kind of problem, and making things understandable for the end-user is a constant challenge.
 
-If I had to summarize our approach:
+## If I had to summarize our approach:
 
 To manage time zones, we should not handle data in the "date" format (without the time information) because a date only makes sense in a particular time zone. This impacts things like usage limits for coupons, or the start and end of a subscription.
 For certain objects, such as invoices, we need a blocked "accounting date" because it is displayed in a document. We have decided to always define it in the timezone applicable to the customer.
