@@ -7,8 +7,7 @@ We’ve come across this tweet from [Peer](https://twitter.com/peer_rich/status/
 
 So here is how we approached time zones at [Lago](http://www.getlago.com/) (we build open-source metering and usage-based billing) and why you might need to think about time zones for your own product too, if you’re addressing a global customer base.
 
-# Billing and Time Zones: why it matters
-Yes. Your timezone may not match your customer's. This could lead to discrepancies in usage ingestion, subscriptions, and invoicing, which may not occur on the date you anticipated.
+Your timezone may not match your customer's. This could lead to discrepancies in usage ingestion, subscriptions, and invoicing, which may not occur on the date you anticipated.
 
 If your customer doesn’t understand what they’re billed for, it erodes trust and will incur “billing disputes”. 
 
@@ -37,40 +36,23 @@ If, instead of changing to Tokyo time, the customer switches to Los Angeles time
 In that case, we need to "realign" the start of the period to January 31, 2023, at 13:59:59 UTC.
 
 ‍
-
-# Our learnings along the way
-[Vincent](https://www.getlago.com/blog/the-4-biggest-problems-with-homemade-billing-systems) in our team was the lead on this feature, here are his own words: 
-
-## 1. What solutions have you considered for "translating" UTC into the end customer's timezone?
 In general, it is considered best practice to store dates in a unified and comparable format from one record to another. That's why we decided to store dates in UTC (in the ISO 8601 format) because it provides a unique reference and is not sensitive to changes in time or modifications to the organization's or customer's timezone. Dates are only converted to the user's format at the last moment for display. We had considered storing dates in the database along with timezone information, but ultimately it made the recording process much more complicated, raised questions about updates, and introduced significant complexity in date comparisons because the organization's and customer's time zones may not be the same.
 
-‍
-
-## 2. How did you learn or find best practices about this topic?
-To be honest, I’ve scrolled the web to learn as many things as I could, I think Stackoverflow was the best source of info, for instance:
-
+Stackoverflow was surprisingly the best source of info, for instance:
 https://stackoverflow.com/questions/33535929/rails-postgres-and-timezone
 https://stackoverflow.com/tags/timezone/info
-3. Did you iterate on the approach? What were your key learnings?
-This is not the first time I have had to deal with this challenge, so I relied heavily on my personal experience and the path was "fairly clear" for me. However, we iterated on the "edge cases" which are numerous with this kind of problem, and making things understandable for the end-user is a constant challenge.
 
-## If I had to summarize our approach:
 
-To manage time zones, we should not handle data in the "date" format (without the time information) because a date only makes sense in a particular time zone. This impacts things like usage limits for coupons, or the start and end of a subscription.
+To manage time zones, we decided not to hangle the "date" format (without the time information) because a date only makes sense in a particular time zone. This impacts things like usage limits for coupons, or the start and end of a subscription.
 For certain objects, such as invoices, we need a blocked "accounting date" because it is displayed in a document. We have decided to always define it in the timezone applicable to the customer.
 Automatic tasks should be processed on an hourly basis, never on a daily basis, because some elements might have “switched” day depending on the time zone, and that impacts billing. This means that instead of wondering "who should I bill today?", the real question is "what are the subscriptions for which we are currently on YYYY-MM-DD?" And safeguards need to be added to avoid billing the same subscription multiple times.
 Postgres (our database) is very helpful for managing time zones, particularly thanks to the [AT TIME ZONE](https://www.postgresql.org/docs/15/functions-datetime.html#FUNCTIONS-DATETIME-ZONECONVERT) operator.
+
 There are many different time zones, depending on the offset from the GMT reference, daylight saving time, and other fun subtleties (for example, some zones in Asia/Oceania have offsets set on quarter-hours). We use a simplified list of 134 zones ([source](https://api.rubyonrails.org/classes/ActiveSupport/TimeZone.html)).
+
 And another fun fact (We had a lot of fun!): Time Zones often have a "friendly name" in the format Continent/City|Island except for UTC and... GMT+12, which only covers two uninhabited American islands :D
 The result
+
 By default, Lago is ingesting usage and invoicing customers based on the system-wide UTC. However, you can decide to change the value at your organization level to make sure that every single customer is billed based on your timezone.
-
-
-In addition to this, you can decide to overwrite this value per customer. The entire billing engine will then follow the exact time zone sets at a customer level. Usage ingestion, expiry dates and invoicing will be triggered based on the timezone of your customer.
-
-
-This translates the entire billing logic to follow your customer’s timezone.
-
-If this seems very simple within Lago, it’s on purpose: we worked hard to abstract the time zone logic, so that you don’t even have to think about it!
 
 Et voilà !
