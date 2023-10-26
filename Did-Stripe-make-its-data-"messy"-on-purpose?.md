@@ -1,7 +1,8 @@
 The founder of [Cal.com](https://cal.com/) had some choice of words for Stripe:
 
 <img width="479" alt="Capture d’écran 2023-10-26 à 10 26 58" src="https://github.com/getlago/lago/assets/85290767/7d162323-cae7-4080-8727-288272a55175">
-Source: [X](https://twitter.com/peer_rich/status/1701291062927503499?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1701291062927503499%7Ctwgr%5Ef27ef9916f11184ec4995cd6dde1389330364ad0%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Fwww.getlago.com%2Fblog%2Fcalculating-stripe-mrr-is-difficult)
+
+Source: [X](https://twitter.com/peer_rich/status/1701291062927503499)
 
 Not very kind words. But unfortunately, he’s right. Calculating MRR using Stripe’s out-of-the-box API is very difficult. This might come as a surprise to many because Stripe does provide a nifty embedded dashboard in its admin portal that includes MRR amongst other core metrics.
 
