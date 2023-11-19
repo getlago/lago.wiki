@@ -22,7 +22,7 @@ In a nutshell, usage-based pricing models have to monitor usage, invoice custome
 
 Metering is the process of collecting events tied to billable units. For instance, metering for an API company would be counting date-stamped API requests. Or, for a seats-based SaaS businesses, metering is accounting for the number of seats added or released.
 
-![Invoicing — Metering](https://github.com/getlago/lago/assets/85290767/b0410671-ec8d-44ca-b0e6-866a727969b2)
+![Invoicing — Metering](https://github.com/getlago/lago/assets/85290767/1fd50240-7353-4416-83b9-9c0142e52fd4)
 
 There are various sub-problems when it comes to scaling metering. Some products might have millions of events to ingest, which need to be efficiently queried to play well with the billing engine (more on that later). These queries often involve date ranges, so timezones also need to be accounted for. 
 
