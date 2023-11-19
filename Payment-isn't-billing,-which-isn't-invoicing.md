@@ -22,7 +22,7 @@ In a nutshell, usage-based pricing models have to monitor usage, invoice custome
 
 Metering is the process of collecting events tied to billable units. For instance, metering for an API company would be counting date-stamped API requests. Or, for a seats-based SaaS businesses, metering is accounting for the number of seats added or released.
 
-![Invoicing — Metering.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/b495b3a0-8912-46af-8abd-7c0beb22ca3c/Invoicing__Metering.png)
+![Invoicing — Metering](https://github.com/getlago/lago/assets/85290767/b0410671-ec8d-44ca-b0e6-866a727969b2)
 
 There are various sub-problems when it comes to scaling metering. Some products might have millions of events to ingest, which need to be efficiently queried to play well with the billing engine (more on that later). These queries often involve date ranges, so timezones also need to be accounted for. 
 
@@ -53,7 +53,7 @@ Additionally, events cannot be double counted other the customer will be over-bi
 
 Billing is the process of calculating how much a customer owes and knowing when they should be charged for it. The former is often conflated with metering—but billing is more holistic, accounting for the total amount owed, including any flat recurring subscription fees or any one-off fees.
 
-![Invoicing — Billing Engine.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/e469b846-565f-449b-9f8d-a5fe7a066f6a/Invoicing__Billing_Engine.png)
+![Invoicing — Billing Engine](https://github.com/getlago/lago/assets/85290767/af080407-4281-4cff-b281-3697c8fccb00)
 
 Billing is also often confused with a payments solution like Stripe. Billing is *not* process of charging a customer, just determine how much and when a customer should be charged. Billing is agnostic to how a customer pays, just that they owe money.
 
@@ -63,7 +63,7 @@ Billing is often the cornerstone piece of the puzzle. In other words, other prod
 
 Another input into billing is pricing. Pricing determines how much metered units actually cost. 
 
-![Payments Diagram — Pricing.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/78d20b06-ca6f-455b-b0e0-baf82c9131c3/Payments_Diagram__Pricing.png)
+![Payments Diagram — Pricing](https://github.com/getlago/lago/assets/85290767/94c5086a-e51f-499d-b7cc-b9f26c134980)
 
 Where pricing gets complicated is due to legacy pricing. As products evolve, so does pricing. Given that many products grandfather in pricing for earlier clients (e.g. let them keep an older rate), pricing can often grow difficult to maintain. Additionally, some companies prorate (charge only for the remainder of a month if a user joins mid-month). And, sometimes pricing drops with bulk usage (graduated pricing), which just adds to the pricing complexity. 
 
@@ -105,7 +105,7 @@ Overall, pricing needs to account for multiple historical pricing models and any
 
 Invoicing is the process of issuing a legal document of a balance owed. Invoicing and billing are often confused, but they actually have very different sub-problems. 
 
-![Payments Diagram — Invoicing.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/239a6427-aa6d-47ad-8cde-0075d2d584fd/Payments_Diagram__Invoicing.png)
+![Payments Diagram — Invoicing](https://github.com/getlago/lago/assets/85290767/f05f2bf1-8f31-48ce-a8ba-bd0dab9e227a)
 
 Whereas billing is focused on how accurately determining how much people owe on any arbitrary pay date, invoicing is about giving the customer something that they could pass through their procurement system. In that sense, invoices are an output of billing.
 
@@ -148,7 +148,7 @@ Invoices are documents that can be voided or marked as paid. They are also often
 
 Payments is the actual process of charging a customer money, either through a credit/debit card transaction, an ACH withdrawal, or another method of payment (including virtual credits). Payments should be considered an input into the billing system as it fulfills a billing object.
 
-![Payments Diagram — Payments.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/6f7acf4e-7e76-4952-867b-95e1278bef1e/Payments_Diagram__Payments.png)
+![Payments Diagram — Payments](https://github.com/getlago/lago/assets/85290767/86d30c8c-1696-4cfb-acc0-455aa0fa2e57)
 
 Payments are almost always handled by a third-party as there are ample subprocesses involved with billing methods. These include interfacing with card issuers (e.g. VISA) and banking provider (e.g. JPMorgan Chase). This shouldn’t be conflated with banking data providers like Plaid but instead payment handlers like Stripe.
 
