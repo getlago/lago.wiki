@@ -44,6 +44,8 @@ Combined with its columnar storage, these traits allow ClickHouse to easily sum,
 As a caveat, Postgres isn’t *entirely* incapable of achieving similar results, but only via a bastion of optimizations. For instance, there is a third-party [[vectorized executor](https://github.com/citusdata/postgres_vectorization_test)](https://github.com/citusdata/postgres_vectorization_test) designed for Postgres that imitates ClickHouse’s native support. There is also [[a Fast Refresh Module](https://aws.amazon.com/blogs/database/building-fast-refresh-capability-in-amazon-rds-for-postgresql/)](https://aws.amazon.com/blogs/database/building-fast-refresh-capability-in-amazon-rds-for-postgresql/) that uses Postgres’s log to dynamically update materialized views. Coupled with Postgres triggers, developers could create a ClickHouse-like set-up. But all of these techniques require *significant* set-up work and additional columns to reach any efficiency that is even comparable to ClickHouse’s.
 
 <img width="631" alt="Untitled (2)" src="https://github.com/getlago/lago/assets/85290767/27120962-d6a1-46e6-b0bf-fe3ec3a65b0a">
+
+
 A relevant [meme](https://posthog.com/blog/clickhouse-vs-postgres) from my Postgres vs Clickhouse guide for PostHog
 
 Recently, the most interesting rift in the Postgres vs OLAP space is [[Hydra](https://www.hydra.so/)](https://www.hydra.so), an open-source, column-oriented distribution of Postgres that was *****very***** recently launched (after our migration to ClickHouse). Had Hydra been available during our decision-making time period, we might’ve made a different choice. However, ClickHouse remains an incredible pick, given its mature product, large community, hardware optimizations, and ease of use side-by-side with Postgres. 
