@@ -74,6 +74,8 @@ lago up front api api-worker api-clock pdf
 
 - Start enjoying your local Lago at https://app.lago.dev
 
+- Start the Rails console with `lago exec api bin/rails console`
+
 ## Setup license service
 
 1. Follow Readme steps [https://github.com/getlago/lago-license](https://github.com/getlago/lago-license)
