@@ -76,6 +76,19 @@ lago up front api api-worker api-clock pdf
 
 - Start the Rails console with `lago exec api bin/rails console`
 
+### Seeding your DB
+
+To ensure your own user is created when starting the app, define the following vars to your `./api/.env` file:
+
+```
+LAGO_CREATE_ORG=true
+LAGO_ORG_USER_EMAIL=your-email@example.com
+LAGO_ORG_USER_PASSWORD=password
+LAGO_ORG_NAME=Acme
+```
+
+If you want to execute all the seeders in `./api/db/seeders/` run `lago exec api bin/rails db:seed`
+
 ## Setup license service
 
 1. Follow Readme steps [https://github.com/getlago/lago-license](https://github.com/getlago/lago-license)
