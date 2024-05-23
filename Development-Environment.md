@@ -62,8 +62,6 @@ cp ./api/.env.dist ./api/.env
 touch ./api/config/master.key
 ```
 
-Populate the `./api/config/master.key`
-
 ## Local Environment Commands
 
 - Start your local environment
