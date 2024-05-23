@@ -83,6 +83,7 @@ LAGO_CREATE_ORG=true
 LAGO_ORG_USER_EMAIL=your-email@example.com
 LAGO_ORG_USER_PASSWORD=password
 LAGO_ORG_NAME=Acme
+LAGO_ORG_API_KEY=<THE GENERATED LICENSE KEY> # Use the license server guide to generate one
 ```
 
 If you want to execute all the seeders in `./api/db/seeders/` run `lago exec api bin/rails db:seed`
