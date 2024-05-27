@@ -12,7 +12,7 @@ About a year ago, we were running up against the wall with our database setup. W
 
 We eventually made a decision. Postgres’s efficiency in answering analytical queries wasn’t cutting it. We needed a more efficient solution—an analytics-friendly OLAP database, to be specific. And we had tons of options. Pinot. Apache Druid. Timescale. <others>. 
 
-We ended up choosing ClickHouse. ClickHouse was blazing fast and definitely above the threshold needed to rectify our problem. However, while our search was prompted by speed issues, we didn’t choose ClickHouse because it was the fastest. It was technically slower than <> and <>. What mattered was that it was *fast* enough. Other highlights sealed the deal: *(i)* an amazing community and *(ii)* a strong managed offering. 
+We ended up choosing ClickHouse. ClickHouse was blazing fast and definitely above the threshold needed to rectify our problem. However, while our search was prompted by speed issues, we didn’t choose ClickHouse because it was the fastest. What mattered was that it was *fast* enough. Other highlights sealed the deal: *(i)* an amazing community and *(ii)* a strong managed offering. 
 
 Let’s back up and look at this story a bit more holistically. 
 
