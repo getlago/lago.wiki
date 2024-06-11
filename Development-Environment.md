@@ -66,7 +66,7 @@ touch ./api/config/master.key
 
 - Start your local environment
 ```shell
-lago up -d db redis traefik mailhog
+lago up -d db redis traefik mailhog clickhouse
 lago up front api api-worker api-clock pdf
 ```
 
