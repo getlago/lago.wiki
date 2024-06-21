@@ -78,7 +78,7 @@ This model is particularly popular for companies that provide a chat interface a
 
 A great example of this is Hugging Face, which has different subscription tiers like Pro, Enterprise, and Hub:  
 
-![Screenshot 2024-04-17 at 7.12.45 PM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/04469bf5-6cee-4cf9-b074-df4bfb576924/Screenshot_2024-04-17_at_7.12.45_PM.png)
+<img width="1444" alt="Screenshot 2024-04-17 at 7 12 45 PM" src="https://github.com/getlago/lago/assets/85290767/f5df6e70-d45f-487e-9f0c-877ac572f349">
 
 Arguably, some companies, like OpenAI, strictly have a subscription rate (and no metered pricing) for user-facing products like ChatGPT. However, these products don’t have usage-based pricing because they have a strict rate limit and hard limits on message length. 
 
@@ -92,7 +92,9 @@ Another element that is arguably a separate tier is BYOK pricing. BYOK—or Brin
 
 BYOK is available in enterprise-targeting products like Amazon. 
 
-![Screenshot 2024-04-17 at 7.17.09 PM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/17c4289e-976d-4666-a45a-80784d734786/Screenshot_2024-04-17_at_7.17.09_PM.png)
+<img width="1229" alt="Screenshot 2024-04-17 at 7 17 09 PM" src="https://github.com/getlago/lago/assets/85290767/acb0332c-76e0-4c9b-aa61-9917717e0413">
+
+
 
 # Question #3: Terms
 
@@ -114,15 +116,17 @@ The obvious solution to a customer not paying is to request prepayment. If users
 
 This creates a new challenge, however. Customer accounts cannot just grind to a halt if credits are exhausted. That would be punishing the best users. Rather, companies need to automatically top-up credits whenever they run dry *or* tolerate some level of negative balances. 
 
-![Prepayment.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/7a8f0d38-17ee-44d9-a791-0fd1b92dc3c5/Prepayment.png)
+![Prepayment](https://github.com/getlago/lago/assets/85290767/b4cd0aab-2b49-400c-98b3-5648cbdadccf)
+
 
 ### Threshold Charging
 
 The other solution is to bill customers whenever usage crosses a reasonable threshold. For instance, if a company can tolerate a $5,000 loss, then they can bill the client whenever they reach $2,500 in costs. If they reach another $2,500 tranche without paying the last invoice, then service can be cut-off. This is particularly reasonable if the payment method is set to auto-pay. 
 
 While this does introduce some risk, it may be preferred over prepayment if there are concerns that prepayment will negatively impact sales. It also transparently provides the customer with a reminder of their spending rate. 
+![Charge Early](https://github.com/getlago/lago/assets/85290767/be6b9353-6f57-4c47-92f6-78861b07270e)
 
-![Charge Early.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/6ef4d0ca-39e4-43df-b1a8-a502b815e86a/Charge_Early.png)
+
 
 There is a complication with this strategy, however. Some customers may reach the billing threshold *really* slowly. Hypothetically, some might *never* reach it. To address this, customers should still be billed at a monthly (or yearly) cadence. That way, their balance is wiped out, restarting the cycle. 
 
