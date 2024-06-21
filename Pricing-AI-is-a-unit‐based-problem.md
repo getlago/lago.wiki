@@ -22,7 +22,7 @@ However, requests are *not* ideal for AI companies. Unlike APIs, where each requ
 
 Tokens is the response to the pitfalls of requests. Tokenization is the process of breaking text into subword units. Each of these units is a token. Tokens recognizes the difference between processing a sentence versus an entire book. 
 
-![Tokenization.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/3e8222cb-590b-4f45-913d-42e35015762a/Tokenization.png)
+![Tokenization](https://github.com/getlago/lago/assets/85290767/8d771629-c34f-4f70-aa67-3881699ec5a7)
 
 By pricing tokens, AI companies—particularly AI model vendors—can better approximate compute power needed with a user-facing abstraction. This is the chosen model for Mistral AI, which prices *millions* of tokens used per model. 
 
@@ -30,7 +30,8 @@ Tokens can both measure the size of an input *and* the size of the output. Somet
 
 Accordingly, [[Mistral.ai](http://mistral.ai/)](http://Mistral.ai) separates pricing for both: 
 
-![Screenshot 2024-04-17 at 7.09.56 PM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/8649944d-9024-46a1-ad96-71212763194f/Screenshot_2024-04-17_at_7.09.56_PM.png)
+<img width="1469" alt="Screenshot 2024-04-17 at 7 09 56 PM" src="https://github.com/getlago/lago/assets/85290767/d61b443e-a7f0-4460-85f3-67f7c3ea8ebb">
+
 
 You’ll notice that the pricing is also split by model type. We’ll discuss that more in the next section, *Tiers*. 
 
@@ -40,7 +41,7 @@ For some companies, metering around underlying model requests isn’t fair to th
 
 Instead, these companies need to bill around *successes*. What constitutes a success depends on the product. For Intercom, it’s resolutions of customer questions: 
 
-![Example of Intercom’s new AI features pricing and packaging](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/64716222-a272-48a5-a681-ae317c2358f5/Screenshot_2024-04-17_at_6.56.27_PM.png)
+<img width="1370" alt="Screenshot 2024-04-17 at 6 56 27 PM" src="https://github.com/getlago/lago/assets/85290767/169e0982-ff71-47c6-8eb4-c671db6d191a">
 
 Example of Intercom’s new AI features pricing and packaging
 
@@ -64,7 +65,8 @@ For companies like Mistral or [[Together.ai](http://together.ai/)](http://Togeth
 
 [Together.ai](http://together.ai/), for instance, offers a 4x spread on token rate depending on the model size, spanning from $0.20 / 1M tokens to $0.90 / 1M tokens. 
 
-![Screenshot 2024-04-17 at 7.11.12 PM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/40ec23a5-2eaf-46bc-8537-d2e1602036ed/Screenshot_2024-04-17_at_7.11.12_PM.png)
+<img width="1436" alt="Screenshot 2024-04-17 at 7 11 12 PM" src="https://github.com/getlago/lago/assets/85290767/05dfd5fd-8b24-41a9-920c-00df01d4aaab">
+
 
 Some customers might use *multiple* models. Accordingly, their billing should have multiple line-items, each with a different token rate. 
 
