@@ -130,7 +130,7 @@ While this does introduce some risk, it may be preferred over prepayment if ther
 
 There is a complication with this strategy, however. Some customers may reach the billing threshold *really* slowly. Hypothetically, some might *never* reach it. To address this, customers should still be billed at a monthly (or yearly) cadence. That way, their balance is wiped out, restarting the cycle. 
 
-![Charge Early (with stop).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/6c37ce59-4682-4248-9790-2e144824e38c/Charge_Early_(with_stop).png)
+![Charge Early](https://github.com/getlago/lago/assets/85290767/edbb3095-fa0e-4aa9-8ee8-a306ec1af6d3)
 
 ## Spending minimums
 
@@ -168,7 +168,7 @@ There are primarily *two* strategies for tracking AI usage, both with pros and c
 
 A common technique for recording usage is by using snapshots. Snapshots aggregate data within a set sub-interval that is much smaller than the billing cycle. Common sub-intervals are hours or days. 
 
-![Snapshot Recording.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/032918cd-1eea-4d61-8cf9-a606cd44179e/Snapshot_Recording.png)
+![Snapshot Recording](https://github.com/getlago/lago/assets/85290767/8db3db03-dbf2-422d-8181-2424dfc20bfe)
 
 Snapshot recording is not as granular to the end user—it puts things into buckets without revealing the exact timestamps of each bucket entry. However, it is easier to maintain and is far more cost effective. There is simply an external job that calculates usage in the background, reporting it to the user whenever available. 
 
@@ -176,7 +176,8 @@ Snapshot recording is not as granular to the end user—it puts things into buck
 
 Alternatively, companies can use event recording. Event recording means dispatching the number of units (e.g. tokens) after every request to the node. That node shares the events to the end user’s frontend. 
 
-![Event Recording.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8e57f5a7-51e8-4801-b785-1445b20209c7/935e5e91-8d61-42b0-b5b3-2e403a70031d/Event_Recording.png)
+![Event Recording](https://github.com/getlago/lago/assets/85290767/e86e8e4f-551f-4328-a300-fd706cf4afe6)
+
 
 Event recording may be appropriate whenever usage is relatively low. But it becomes extremely expensive on compute for both the backend and frontend whenever usage grows past the hundreds of thousands. 
 
