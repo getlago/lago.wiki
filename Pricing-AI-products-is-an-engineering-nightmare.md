@@ -130,7 +130,8 @@ While this does introduce some risk, it may be preferred over prepayment if ther
 
 There is a complication with this strategy, however. Some customers may reach the billing threshold *really* slowly. Hypothetically, some might *never* reach it. To address this, customers should still be billed at a monthly (or yearly) cadence. That way, their balance is wiped out, restarting the cycle. 
 
-![Charge Early](https://github.com/getlago/lago/assets/85290767/edbb3095-fa0e-4aa9-8ee8-a306ec1af6d3)
+![Charge_Early_(with_stop)](https://github.com/getlago/lago/assets/85290767/85420926-1ac8-473a-9669-84a708796efd)
+
 
 ## Spending minimums
 
