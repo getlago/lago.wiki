@@ -1,4 +1,4 @@
-I recently watched [[Pieter Levels' interview](https://www.youtube.com/watch?v=oFtjKbXKqbg)](https://www.youtube.com/watch?v=oFtjKbXKqbg) with Lex Friedman and dove through the comments. Most discussed one hallmark topic: Pieter’s 1-click deployment system that only leverages local tests for testing. In Pieter’s own words, he’s notorious for not setting up staging servers. He prefers a stripped-down pipeline, something that enables him to ship fast.
+I recently watched [Pieter Levels' interview](https://www.youtube.com/watch?v=oFtjKbXKqbg) with Lex Friedman and dove through the comments. Most discussed one hallmark topic: Pieter’s 1-click deployment system that only leverages local tests for testing. In Pieter’s own words, he’s notorious for not setting up staging servers. He prefers a stripped-down pipeline, something that enables him to ship fast.
 
 I’m watching all of this and thinking… *must be nice*. 
 
