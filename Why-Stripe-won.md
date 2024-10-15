@@ -48,13 +48,16 @@ Stripe also entered the tax software space, launching **Stripe Tax** and acquiri
 Stripe is known for pricing its products with a percentage-based cut on revenue, including for software offerings. This strategy hasn’t seen significant changes, likely because it works for both Stripe and its customers. Modifying it could disrupt Stripe’s installed user base and negatively affect financial metrics—something the company would want to avoid ahead of an IPO.
 
 <img width="479" alt="Capture d’écran 2024-10-15 à 11 22 00" src="https://github.com/user-attachments/assets/94737eec-7adf-40e4-b4d5-b349e96a1258">
-Source: [X](https://x.com/marckohlbrugge/status/1677046520703598596)
+
+Source: [X fka Twitter](https://x.com/marckohlbrugge/status/1677046520703598596)
 
 <img width="473" alt="Capture d’écran 2024-10-15 à 11 23 21" src="https://github.com/user-attachments/assets/89358f3c-d628-48ef-8ead-5bfde040772f">
-Source: [X](https://x.com/ryanseanbadger/status/1738578670606840250)
+
+Source: [X fka Twitter](https://x.com/ryanseanbadger/status/1738578670606840250)
 
 <img width="469" alt="Capture d’écran 2024-10-15 à 11 21 28" src="https://github.com/user-attachments/assets/9b20a3ad-627d-4a66-855a-c6dd3378ca84">
-Source: [X](https://x.com/rexsalisbury/status/1844882353983979579)
+
+Source: [X fka Twitter](https://x.com/rexsalisbury/status/1844882353983979579)
 
 ### How Open Can Stripe Be?
 
@@ -65,7 +68,8 @@ A recent focus for Stripe has been “extended interoperability”—allowing pr
 - Can Stripe balance openness with maintaining the value of its ecosystem without cannibalizing revenue?
 
 <img width="471" alt="Capture d’écran 2024-10-15 à 11 32 31" src="https://github.com/user-attachments/assets/7c03ce76-a8a5-4ef4-89f4-fc4981d87eb1">
-Source: [X](https://x.com/rexsalisbury/status/1844882353983979579)
+
+Source: [X fka Twitter](https://x.com/rexsalisbury/status/1844882353983979579)
 
 Stripe’s success is built on a closed ecosystem of interconnected products centered around payments. Even exporting Data outside the Stripe Ecosystem is a pain, except if you use "Stripe Data" products, more [here](https://www.getlago.com/blog/calculating-stripe-mrr-is-difficult). While these products work seamlessly within the Stripe environment, exporting data out of Stripe can be challenging. This raises concerns about how transparent and open they can be, especially when their users’ interests conflict with their own.
 
