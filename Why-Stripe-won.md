@@ -47,11 +47,10 @@ Stripe also entered the tax software space, launching **Stripe Tax** and acquiri
 
 Stripe is known for pricing its products with a percentage-based cut on revenue, including for software offerings. This strategy hasn’t seen significant changes, likely because it works for both Stripe and its customers. Modifying it could disrupt Stripe’s installed user base and negatively affect financial metrics—something the company would want to avoid ahead of an IPO.
 
-![Source](X)
+<img width="479" alt="Capture d’écran 2024-10-15 à 11 22 00" src="https://github.com/user-attachments/assets/94737eec-7adf-40e4-b4d5-b349e96a1258">
+<img width="473" alt="Capture d’écran 2024-10-15 à 11 23 21" src="https://github.com/user-attachments/assets/89358f3c-d628-48ef-8ead-5bfde040772f">
+<img width="471" alt="Capture d’écran 2024-10-15 à 11 32 31" src="https://github.com/user-attachments/assets/0f36a93e-d18d-434a-8fde-af2c1ba85585">
 
-![Source](X)
-
-![Source](X)
 
 ### How Open Can Stripe Be?
 
