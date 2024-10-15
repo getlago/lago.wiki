@@ -48,9 +48,13 @@ Stripe also entered the tax software space, launching **Stripe Tax** and acquiri
 Stripe is known for pricing its products with a percentage-based cut on revenue, including for software offerings. This strategy hasn’t seen significant changes, likely because it works for both Stripe and its customers. Modifying it could disrupt Stripe’s installed user base and negatively affect financial metrics—something the company would want to avoid ahead of an IPO.
 
 <img width="479" alt="Capture d’écran 2024-10-15 à 11 22 00" src="https://github.com/user-attachments/assets/94737eec-7adf-40e4-b4d5-b349e96a1258">
-<img width="473" alt="Capture d’écran 2024-10-15 à 11 23 21" src="https://github.com/user-attachments/assets/89358f3c-d628-48ef-8ead-5bfde040772f">
-<img width="471" alt="Capture d’écran 2024-10-15 à 11 32 31" src="https://github.com/user-attachments/assets/0f36a93e-d18d-434a-8fde-af2c1ba85585">
+Source: [X](https://x.com/marckohlbrugge/status/1677046520703598596)
 
+<img width="473" alt="Capture d’écran 2024-10-15 à 11 23 21" src="https://github.com/user-attachments/assets/89358f3c-d628-48ef-8ead-5bfde040772f">
+Source: [X](https://x.com/ryanseanbadger/status/1738578670606840250)
+
+<img width="469" alt="Capture d’écran 2024-10-15 à 11 21 28" src="https://github.com/user-attachments/assets/9b20a3ad-627d-4a66-855a-c6dd3378ca84">
+Source: [X](https://x.com/rexsalisbury/status/1844882353983979579)
 
 ### How Open Can Stripe Be?
 
@@ -60,36 +64,21 @@ A recent focus for Stripe has been “extended interoperability”—allowing pr
 - Will they connect with processors requested by users, even if those processors are direct competitors?
 - Can Stripe balance openness with maintaining the value of its ecosystem without cannibalizing revenue?
 
-![Source](X)
+<img width="471" alt="Capture d’écran 2024-10-15 à 11 32 31" src="https://github.com/user-attachments/assets/7c03ce76-a8a5-4ef4-89f4-fc4981d87eb1">
+Source: [X](https://x.com/rexsalisbury/status/1844882353983979579)
 
-Stripe’s success is built on a closed ecosystem of interconnected products centered around payments. While these products work seamlessly within the Stripe environment, exporting data out of Stripe can be challenging. This raises concerns about how transparent and open they can be, especially when their users’ interests conflict with their own.
+Stripe’s success is built on a closed ecosystem of interconnected products centered around payments. Even exporting Data outside the Stripe Ecosystem is a pain, except if you use "Stripe Data" products, more [here](https://www.getlago.com/blog/calculating-stripe-mrr-is-difficult). While these products work seamlessly within the Stripe environment, exporting data out of Stripe can be challenging. This raises concerns about how transparent and open they can be, especially when their users’ interests conflict with their own.
 
-Here’s a slide from our Series A deck. While I’m an ex-McKinsey consultant (and not a fan of building slides, building companies is much more fun :) ), the design is simple because we weren’t actively fundraising at the time ([full deck here](link-to-full-deck)).
+Here’s a slide from our Series A deck. While I’m an ex-McKinsey consultant (and not a fan of building slides, building companies is much more fun :) ), the design is simple because we weren’t actively fundraising at the time ([full deck here](https://www.linkedin.com/posts/anhthochuong_fundraising-deck-lago-open-source-revenue-activity-7241808137740066817-VFnq?utm_source=share&utm_medium=member_desktop)).
+
+<img width="654" alt="Capture d’écran 2024-10-15 à 09 16 08" src="https://github.com/user-attachments/assets/4036d85a-77b1-44b2-a517-124c1ca43704">
+
 
 We believe Stripe succeeded with its closed ecosystem strategy—a model that comes with trade-offs but undoubtedly fueled its growth. That said, we also see demand for an open and transparent approach:
 
 - Transparency and openness: Open-source and user-centric.
 - Interoperability from day one: Lago is tool-agnostic, allowing anyone to build connectors and prioritizing native integrations based on user requests.
-- Financial software-first: Users own and control their data, with the option to self-host instead of paying for Stripe Data Pipeline.
+- Financial software-first: Users own and control their data, with the option to self-host instead of paying for Stripe Data Pipeline  .
 
 Is it bold, maybe even a bit crazy, to think alternatives to Stripe can succeed? Probably. But that’s the essence of entrepreneurship!
 
-## Closing Thoughts
-
-Last but not least, Stripe keeps announcing “extended interoperability”: meaning Stripe Billing and Stripe Radar can now be used with “non-Stripe transactions.” 
-
-How far can they go on interoperability? Will they prioritize interoperability with processors that are asked by their user base, even if that means connecting with direct competitors? Can they still maintain their value and avoid revenue cannibalization? How transparent and open can this be when their users and their own interests are conflicting?
-
-To reiterate, Stripe’s success was built out of a closed ecosystem of “compound products” that revolved around their payment product. Even getting revenue data out of the Stripe ecosystem is painful, but the Stripe products work seamlessly together.
-
-Here’s a slide we used in our series A deck. I’m an ex-McKinsey but hate making slides, and we were not actively raising, so the design is simplistic.
-
-We simply believe Stripe “won” through their “closed ecosystem” strategy—that, as any strategy has pros and cons, definitely made Stripe successful. We also strongly believe there’s demand for a more open and transparent approach.
-
-An approach that:
-
-- Is as transparent and open as possible: with open-source
-- Emphasizes interoperability from day one - Lago is agnostic to adjacent tools; anyone can build connectors, and we prioritize native integrations based on users’ requests.
-- Starts with financial software, not payments, and lets users own their own data, even host it if they want to (versus making them pay for Stripe Data Pipeline).
-
-Is it bold and a bit crazy to think alternatives can exist, when Stripe won? Probably, but that’s what entrepreneurship is all about!
