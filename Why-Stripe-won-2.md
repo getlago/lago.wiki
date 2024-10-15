@@ -1,115 +1,58 @@
-# Why Stripe Won
+# How far can Stripe go?
 
-In 2014, tasked with replacing a payment stack at a Paris-based startup, I found it surprisingly hard to evaluate payment processors due to unclear info and technical challenges.
-
-We eventually chose Stripe, even though it was brand new in Europe, thanks to its clear pricing, easy developer adoption, and straightforward documentation.
-
-Despite initial skepticism, Stripe is now a highly respected brand in tech and beyond. The key question now is how much of the financial stack Stripe will dominate going forward.
-
-Here’s a brief look at the key ingredients behind an outlier’s success.
+In 2014, tasked with replacing a payment stack at a Paris-based startup, I found it surprisingly hard to evaluate payment processors due to unclear info and technical challenges. We eventually chose Stripe, even though it was brand new in Europe, thanks to its clear pricing, easy developer adoption, and straightforward documentation. Despite initial skepticism, Stripe is now a highly respected brand in tech and beyond. The key question now is how much of the financial stack Stripe will dominate going forward. Here’s a brief look at the key ingredients behind an outlier’s success.
 
 ## Disclaimer
 
 I’m not a fan of “overnight success stories” because they overlook the hard work, resilience, and persistence involved. Stripe worked tirelessly to build a complete product, overcome trust issues, and navigate regulations—especially challenging when handling money flows.
 
----
+## Stripe picked the right “wave”
 
-### Stripe picked the right “wave”
+Stripe was founded in 2010 and definitely rode the e-commerce wave. The same year that Cyber Monday Sales in the US surpassed $1 billion. To give another example, in 2000, only 22% of Americans used a computer or phone to buy something online, whereas 80% of them did it in 2017. Stripe was picked by Shopify, and it definitely grew with the winners they were picking as customers. Although it seems to be obvious in hindsight (like all things in entrepreneurship), picking the right wave (powerful enough) at the right moment (before it becomes obvious), and matching its speed by paddling hard enough (ok I’ll stop the surf metaphors here) is a skill.
 
-Stripe was founded in 2010 and definitely rode the e-commerce wave.
+## Stripe had an incredibly good taste
 
-The same year, Cyber Monday sales in the US surpassed $1 billion. In 2000, only 22% of Americans bought something online, but by 2017, 80% did. Stripe was chosen by Shopify and grew alongside successful clients.
+Stripe prioritized a group often overlooked in the payments industry: developers. Traditionally, payment processors were selected by finance teams, focusing on pricing, regulations, and coverage. Developers' input was rarely considered, even though a payment solution that wasn’t developer-friendly could lead to significant technical and business issues. Only experienced leaders understood that involving developers in the decision-making process was crucial to avoid long-term technical debt.
 
-While hindsight makes this seem obvious, identifying the right trend at the right moment—and moving fast enough to ride it—is a skill.
+Stripe fully committed to the developer community, prioritizing the developer experience with strong conviction. While its documentation is highly praised, the true breakthrough was that developers could implement a payment system over a weekend, allowing businesses to start earning revenue quickly. This was a stark contrast to the traditional banking process, which involved multiple calls, extensive paperwork, and outdated technical documentation.
 
----
+## Stripe diversified the product offering early on, and Stripe Connect was a hit
 
-### Stripe had incredibly good taste  
+Beyond expanding into Europe and Canada in 2013, Stripe also ventured into adjacent markets. They launched **Stripe Atlas** in 2015, helping global entrepreneurs set up U.S. businesses, and **Stripe Radar**, a fraud prevention tool. However, the standout product is **Stripe Connect**, which enables businesses to create their own payment platforms with minimal regulatory effort, effectively turning many into vertical SaaS providers. While payments are often commoditized, Stripe Connect's ease of use remains unmatched in the market.
 
-Stripe focused on a group often ignored by payment processors: **developers**. Payment systems were traditionally selected by finance teams, focusing on pricing, regulations, and coverage, with little input from developers. This led to technical debt and issues down the line. 
+## Stripe showed extreme resiliency in 2022 and is now “gushing with cash”
 
-Stripe, however, prioritized developers, making their experience seamless. The breakthrough? Developers could implement Stripe’s payment system in a weekend, allowing businesses to start generating revenue immediately. In contrast, traditional solutions required lengthy paperwork and outdated documentation.
+According to The Information, Stripe reported around $615 million in free cash flow for the quarter ending in June, a major improvement from its $500 million cash burn in 2022. This figure exceeded the free cash flow of its rival Adyen for the first half of 2023. Stripe’s non-payments business, particularly billing software, has seen significant growth, with clients such as OpenAI, Atlassian, and Notion. The company expects its billing and tax software division to soon reach an annual revenue run rate of $500 million. Gartner recently recognized Stripe as a top provider in this space.
 
----
+## Stripe continues to switch gears and is eyeing software margins
 
-### Stripe Connect and Product Diversification  
+At the Stripe Session in April 2024, several major updates were announced, with a strong focus on using AI to enhance payment systems and improve user experience. Some key announcements include:
 
-Beyond entering Europe and Canada in 2013, Stripe expanded into new markets. In 2015, it launched **Stripe Atlas** to help entrepreneurs set up U.S. companies and **Stripe Radar** to fight fraud. However, the standout was **Stripe Connect**, which allowed businesses to create payment platforms with minimal regulatory burden, transforming many into vertical SaaS providers. 
+- **AI-powered tools**: Stripe introduced AI-driven upgrades like the "Optimized Checkout Suite," which personalizes payment methods for users, and new fraud prevention features through "Radar Assistant." This allows businesses to use AI to reduce fraud while minimizing false positives.
+- **Modular Services: Stripe is opening up**: Stripe made its core products—such as the Optimized Checkout Suite and Stripe Billing—available to companies using other payment providers. This modular approach provides flexibility for businesses looking to integrate specific Stripe features without overhauling their payment systems.
+- **Revenue automation**: Stripe also enhanced its revenue management tools, including the ability to support more B2B pricing models, in addition to the B2C and pure subscription models it catered to so far.
 
-While payments are often commoditized, Stripe Connect’s ease of use remains unmatched.
+## How far can Stripe go?
 
----
+### Stripe: Moving Beyond Payments to Financial Software
 
-### Extreme Resiliency in 2022: Now “Gushing with Cash”  
+Stripe is expanding its focus from payments to financial software. It’s easy to envision Stripe becoming a leader in financial software, with payments evolving into more of a “loss leader” to drive adoption of other products. However, this raises some key questions:
 
-According to [The Information](https://www.theinformation.com/articles/stripe-now-gushing-money-plans-new-employee-tender?rc=rqh8da), Stripe reported around $615 million in free cash flow for the quarter ending June 2023—an incredible turnaround from its $500 million cash burn in 2022. 
-
-Stripe’s non-payments business is also growing rapidly, with clients like **OpenAI**, **Atlassian**, and **Notion**. Billing and tax software are expected to hit a $500 million annual revenue run rate. Gartner even recognized Stripe as a leading provider in this area.
-
----
-
-### Stripe Shifts Gears: Eyeing Software Margins  
-
-At **Stripe Sessions 2024**, several key announcements highlighted their shift toward software and AI:
-
-1. **AI-powered tools**  
-   Stripe introduced the "Optimized Checkout Suite," which uses AI to personalize payment methods and enhance fraud prevention through the **Radar Assistant**.
-
-2. **Modular services: Stripe opens up**  
-   Stripe is now offering core products—like the Optimized Checkout Suite and Stripe Billing—to businesses using other payment providers, increasing flexibility.
-
-3. **Revenue automation**  
-   Stripe improved revenue management tools to support more B2B pricing models, complementing the [B2C and subscription models it already offers](https://www.getlago.com/blog/is-stripe-using-stripe).
-
-----
-How far can Stripe go?
-
-Stripe: Moving Beyond Payments to Financial Software
-
-Stripe is expanding its focus from payments to financial software. It’s easy to envision Stripe becoming a leader in financial software, with payments evolving into more of a “loss leader” to drive adoption of other products.
-
-However, this raises some key questions:
-
-Can Stripe’s software products stand on their own?
-
+**Can Stripe’s software products stand on their own?**  
 Would companies use them even if they don’t rely on Stripe Payments?
 
-Recently, Stripe has focused heavily on billing, with major public announcements at Sessions, billboards in the Bay Area, and white papers. Stripe’s RFA products are projected [to generate over $500 million in revenue](https://stripe.com/newsroom/news/stripe-named-a-leader-by-gartner). This rapid growth is clear, but a critical question remains: Despite their efforts, Stripe’s billing product is still playing catch-up with more specialized B2B billing solutions ([example 1](https://www.reddit.com/r/stripe/comments/1dzr099/meters_usage_based_billing_aggregation_methods/), [example 2](https://www.reddit.com/r/stripe/comments/1fjqlx4/using_usagebased_pricing_for_saas/), [example 3](https://www.linkedin.com/safety/go?url=https%3A%2F%2Fwww.roastmypricingpage.com%2Fblog%2Fimplementing-usage-based-pricing-with-stripe)).
+Recently, Stripe has focused heavily on billing, with major public announcements at Sessions, billboards in the Bay Area, and white papers. Stripe’s RFA products are projected to generate over $500 million in revenue. This rapid growth is clear, but a critical question remains: Despite their efforts, Stripe’s billing product is still playing catch-up with more specialized B2B billing solutions ([example 1](https://www.reddit.com/r/stripe/comments/1dzr099/meters_usage_based_billing_aggregation_methods/), [example 2](https://www.reddit.com/r/stripe/comments/1fjqlx4/using_usagebased_pricing_for_saas/), [example 3](https://www.linkedin.com/safety/go?url=https%3A%2F%2Fwww.roastmypricingpage.com%2Fblog%2Fimplementing-usage-based-pricing-with-stripe)). Shifting from a product rooted in B2C and subscription models to one that serves B2B use cases is a significant transition that takes time. Stripe has moved quickly given its size, but competing priorities—unlike vertical specialists focused solely on billing, tax, or fraud—slow progress.
 
-Source: [Taxjar.com](https://www.taxjar.com/taxjar-and-stripe-tax)
+Stripe also entered the tax software space, launching **Stripe Tax** and acquiring **TaxJar** in 2021. TaxJar was meant to become a key part of Stripe’s revenue platform, but the two products are still marketed separately, with Stripe Tax positioned as “working better with Stripe Payments.” Meanwhile, specialized players like **Avalara**, **Anrok**, and **Fonoa** have continued to thrive, offering solutions compatible with multiple payment processors, including Stripe. This highlights the market opportunities that remain open, even after Stripe’s acquisition of TaxJar.
 
-Stripe entered the tax software space by launching Stripe Tax and acquiring TaxJar in 2021. TaxJar was intended to become [a key part of Stripe’s revenue platform](https://stripe.com/newsroom/news/taxjar). However, the two products are still marketed separately, with Stripe Tax positioned as “working better with Stripe Payments.” Meanwhile, specialized players like Avalara, Anrok, and Fonoa continue to thrive, offering solutions that integrate with multiple payment processors.
+![Source: Taxjar.com](https://lh7-rt.googleusercontent.com/docsz/AD_4nXci3zo-jTYam1SQVOCoQVftQOPZaPqw1V3ZSD6t8PPpIbmwGS5U6ov-w1f5khElMg37OVdlPx0cJvjDNsCM3opUGsjq5v0KA1ZRFnhooiB7NIXAtTv-QGA8_OEhyYQ6c4Nl_VQ16O4kMlCP2p03r1CqlyE?key=95R-o0PPO4v_j_nrySM-ew)
 
-Pricing Structure: A Double-Edged Sword
+### Pricing Structure: A Double-Edged Sword
 
-Stripe uses a percentage-based pricing strategy across its product offerings. This model has proven effective but offers limited flexibility. Adjusting it could risk disrupting Stripe’s user base and impacting financial metrics—critical considerations as the company prepares for an IPO.
+Stripe is known for pricing its products with a percentage-based cut on revenue, including for software offerings. This strategy hasn’t seen significant changes, likely because it works for both Stripe and its customers. Modifying it could disrupt Stripe’s installed user base and negatively affect financial metrics—something the company would want to avoid ahead of an IPO.
 
-Source: [X](https://x.com/rexsalisbury/status/1844882353983979579)
+![Source: X](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfU9PwJ-C9fpS1GXs_IG4RPuxNAZjsRFTuwLUhi3OeKbq98QSozEuwUEs4bbSCnZPoMeEz6My_FLePMfAXlP7OtCKvWx_XGeN1V1Z7cdpbyJIn8hXIp2WUPBcK6xXJTjmKe0aXdinQLpsrMH5l-Um2nHXUR?key=95R-o0PPO4v_j_nrySM-ew)
 
-Source: [X](https://x.com/marckohlbrugge/status/1677046520703598596)
+![Source: X](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcWjvv7qF3Z2-5bmdQJnAGJ_4zgJgGsVBLCvOP9xBJnQia4XwKI9idBCk4Fs5cDoyy5r-YMkwZsYcyF4LNN6x2eccIHO4GiYGeHB7VNK15MlailsD4bORmaJHSFzInqW9pUfTgaGxxj2cdfABlnQSK4KUvb?key=95R-o0PPO4v_j_nrySM-ew)
 
-How Open Can Stripe Be?
-
-Stripe is focusing on extended interoperability—allowing products like Stripe Billing and Stripe Radar to work with non-Stripe transactions.
-
-Some key questions:
-
-	•	How far will Stripe go with interoperability?
-	•	Will they connect with competing processors at the request of users?
-	•	Can Stripe balance openness with maintaining the value of its ecosystem?
-
-Source: [X](https://x.com/rexsalisbury/status/1844882353983979579)
-
-Stripe’s success is built on a closed ecosystem of interconnected products. While these products work seamlessly within the Stripe environment, exporting data from Stripe remains challenging ([example](https://www.getlago.com/blog/calculating-stripe-mrr-is-difficult)).
-
-Full deck [here](https://www.linkedin.com/posts/anhthochuong_fundraising-deck-lago-open-source-revenue-activity-7241808137740066817-VFnq?utm_source=share&utm_medium=member_desktop)
-
-We believe Stripe thrived with its closed ecosystem strategy. However, we also see growing demand for an open and transparent approach:
-
-	•	Transparency and openness: Open-source and user-centric.
-	•	Interoperability from day one: Tool-agnostic, with user-driven native integrations.
-	•	Financial software-first: Users own and control their data, with self-hosting options available.
-
-Is it bold to believe that alternatives to Stripe can succeed? Absolutely! But that’s the essence of entrepreneurship.
-
-This version uses Markdown-compliant formatting for GitHub Wiki. You can copy and paste it directly into a GitHub Wiki page, and it will render with proper links and images. Let me know if anything needs further tweaking!
+![Source: X](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeX_xRXNkD9IVWpxH_P0apqGvjYxO5GcUvMGdxazONLyptjZYfrsK6z8TwoarmlUUYkkxNGpIYn3A0k2A1OLgZvIAFr_ux-5AEqXEz7CZGyZAtI5RvHLJC0pbIE6IkhZPYBWhp5VL-Fpi46wzbqs0nk
