@@ -1,30 +1,28 @@
-# How far can Stripe go?
-
 In 2014, tasked with replacing a payment stack at a Paris-based startup, I found it surprisingly hard to evaluate payment processors due to unclear info and technical challenges. We eventually chose Stripe, even though it was brand new in Europe, thanks to its clear pricing, easy developer adoption, and straightforward documentation. Despite initial skepticism, Stripe is now a highly respected brand in tech and beyond. The key question now is how much of the financial stack Stripe will dominate going forward. Here’s a brief look at the key ingredients behind an outlier’s success.
 
 ## Disclaimer
 
 I’m not a fan of “overnight success stories” because they overlook the hard work, resilience, and persistence involved. Stripe worked tirelessly to build a complete product, overcome trust issues, and navigate regulations—especially challenging when handling money flows.
 
-## Stripe picked the right “wave”
+### Stripe picked the right “wave”
 
 Stripe was founded in 2010 and definitely rode the e-commerce wave. The same year that Cyber Monday Sales in the US surpassed $1 billion. To give another example, in 2000, only 22% of Americans used a computer or phone to buy something online, whereas 80% of them did it in 2017. Stripe was picked by Shopify, and it definitely grew with the winners they were picking as customers. Although it seems to be obvious in hindsight (like all things in entrepreneurship), picking the right wave (powerful enough) at the right moment (before it becomes obvious), and matching its speed by paddling hard enough (ok I’ll stop the surf metaphors here) is a skill.
 
-## Stripe had an incredibly good taste
+### Stripe had an incredibly good taste
 
 Stripe prioritized a group often overlooked in the payments industry: developers. Traditionally, payment processors were selected by finance teams, focusing on pricing, regulations, and coverage. Developers' input was rarely considered, even though a payment solution that wasn’t developer-friendly could lead to significant technical and business issues. Only experienced leaders understood that involving developers in the decision-making process was crucial to avoid long-term technical debt.
 
 Stripe fully committed to the developer community, prioritizing the developer experience with strong conviction. While its documentation is highly praised, the true breakthrough was that developers could implement a payment system over a weekend, allowing businesses to start earning revenue quickly. This was a stark contrast to the traditional banking process, which involved multiple calls, extensive paperwork, and outdated technical documentation.
 
-## Stripe diversified the product offering early on, and Stripe Connect was a hit
+### Stripe diversified the product offering early on, and Stripe Connect was a hit
 
 Beyond expanding into Europe and Canada in 2013, Stripe also ventured into adjacent markets. They launched **Stripe Atlas** in 2015, helping global entrepreneurs set up U.S. businesses, and **Stripe Radar**, a fraud prevention tool. However, the standout product is **Stripe Connect**, which enables businesses to create their own payment platforms with minimal regulatory effort, effectively turning many into vertical SaaS providers. While payments are often commoditized, Stripe Connect's ease of use remains unmatched in the market.
 
-## Stripe showed extreme resiliency in 2022 and is now “gushing with cash”
+### Stripe showed extreme resiliency in 2022 and is now “gushing with cash”
 
 According to The Information, Stripe reported around $615 million in free cash flow for the quarter ending in June, a major improvement from its $500 million cash burn in 2022. This figure exceeded the free cash flow of its rival Adyen for the first half of 2023. Stripe’s non-payments business, particularly billing software, has seen significant growth, with clients such as OpenAI, Atlassian, and Notion. The company expects its billing and tax software division to soon reach an annual revenue run rate of $500 million. Gartner recently recognized Stripe as a top provider in this space.
 
-## Stripe continues to switch gears and is eyeing software margins
+### Stripe continues to switch gears and is eyeing software margins
 
 At the Stripe Session in April 2024, several major updates were announced, with a strong focus on using AI to enhance payment systems and improve user experience. Some key announcements include:
 
@@ -57,7 +55,7 @@ Stripe is known for pricing its products with a percentage-based cut on revenue,
 
 ![Source](X)
 
-## How Open Can Stripe Be?
+### How Open Can Stripe Be?
 
 A recent focus for Stripe has been “extended interoperability”—allowing products like Stripe Billing and Stripe Radar to work with non-Stripe transactions. However, questions arise:
 
