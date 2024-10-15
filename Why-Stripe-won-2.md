@@ -98,17 +98,3 @@ An approach that:
 - Starts with financial software, not payments, and lets users own their own data, even host it if they want to (versus making them pay for Stripe Data Pipeline).
 
 Is it bold and a bit crazy to think alternatives can exist, when Stripe won? Probably, but that’s what entrepreneurship is all about!
-
-## The Bigger Question
-
-The question is: can Stripe build a “best of breed” software product, or are their products just riding the wave opened by “Stripe Payments”? 
-
-Historically, Stripe's products like Stripe Billing only worked with Stripe Payments, meaning customers couldn't use them with other processors like Adyen or RazorPay. However, recent announcements indicate that Stripe will now allow some core products to integrate with other payment providers.
-
-This is a bold move to reposition Stripe as a **financial software company**, leveraging the trust and network it has built over the years. The decision to enter the software market makes business sense, but it also raises questions about execution.
-
-For example, Stripe Billing was designed to work seamlessly with Stripe Payments. Now, it will need to function just as well with competing processors like Adyen. Similarly, Stripe Tax, their tax management software may face challenges in adapting to different payment processors since it was built around Stripe’s payment data. There’s also a risk that offering modularity could lead to customers churning away from their own payment product (which is the least differentiated and the most sensitive to pricing).
-
-The bigger question is therefore: how open can Stripe be? 
-
-Can they still maintain their value and avoid revenue cannibalization? Stripe’s success was built out of a closed ecosystem of “compound products” that revolved around their payment products. Even getting revenue data out of the Stripe ecosystem is painful. How will it compete with specialized software companies that have always been open to multiple payment processors, and flexed the go-to-market muscle on selling financial software itself, not selling software as a byproduct of Stripe Payments?
