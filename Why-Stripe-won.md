@@ -32,11 +32,9 @@ At the Stripe Session in April 2024, several major updates were announced, with 
 
 ## How far can Stripe go?
 
-### Stripe: Moving Beyond Payments to Financial Software
-
 Stripe is expanding its focus from payments to financial software. It’s easy to envision Stripe becoming a leader in financial software, with payments evolving into more of a “loss leader” to drive adoption of other products. However, this raises some key questions:
 
-**Can Stripe’s software products stand on their own?**  
+### Can Stripe’s software products stand on their own?
 Would companies use them even if they don’t rely on Stripe Payments?
 
 Recently, Stripe has focused heavily on billing, with major public announcements at Sessions, billboards in the Bay Area, and white papers. Stripe’s RFA products are projected to generate over $500 million in revenue. This rapid growth is clear, but a critical question remains: Despite their efforts, Stripe’s billing product is still playing catch-up with more specialized B2B billing solutions ([example 1](https://www.reddit.com/r/stripe/comments/1dzr099/meters_usage_based_billing_aggregation_methods/), [example 2](https://www.reddit.com/r/stripe/comments/1fjqlx4/using_usagebased_pricing_for_saas/), [example 3](https://www.linkedin.com/safety/go?url=https%3A%2F%2Fwww.roastmypricingpage.com%2Fblog%2Fimplementing-usage-based-pricing-with-stripe)). Shifting from a product rooted in B2C and subscription models to one that serves B2B use cases is a significant transition that takes time. Stripe has moved quickly given its size, but competing priorities—unlike vertical specialists focused solely on billing, tax, or fraud—slow progress.
@@ -45,7 +43,7 @@ Stripe also entered the tax software space, launching **Stripe Tax** and acquiri
 
 ![Source: Taxjar.com](https://lh7-rt.googleusercontent.com/docsz/AD_4nXci3zo-jTYam1SQVOCoQVftQOPZaPqw1V3ZSD6t8PPpIbmwGS5U6ov-w1f5khElMg37OVdlPx0cJvjDNsCM3opUGsjq5v0KA1ZRFnhooiB7NIXAtTv-QGA8_OEhyYQ6c4Nl_VQ16O4kMlCP2p03r1CqlyE?key=95R-o0PPO4v_j_nrySM-ew)
 
-# Pricing Structure: A Double-Edged Sword
+### Pricing Structure: A Double-Edged Sword
 
 Stripe is known for pricing its products with a percentage-based cut on revenue, including for software offerings. This strategy hasn’t seen significant changes, likely because it works for both Stripe and its customers. Modifying it could disrupt Stripe’s installed user base and negatively affect financial metrics—something the company would want to avoid ahead of an IPO.
 
