@@ -61,3 +61,55 @@ At **Stripe Sessions 2024**, several key announcements highlighted their shift t
 3. **Revenue automation**  
    Stripe improved revenue management tools to support more B2B pricing models, complementing the [B2C and subscription models it already offers](https://www.getlago.com/blog/is-stripe-using-stripe).
 
+----
+How far can Stripe go?
+
+Stripe: Moving Beyond Payments to Financial Software
+
+Stripe is expanding its focus from payments to financial software. It’s easy to envision Stripe becoming a leader in financial software, with payments evolving into more of a “loss leader” to drive adoption of other products.
+
+However, this raises some key questions:
+
+Can Stripe’s software products stand on their own?
+
+Would companies use them even if they don’t rely on Stripe Payments?
+
+Recently, Stripe has focused heavily on billing, with major public announcements at Sessions, billboards in the Bay Area, and white papers. Stripe’s RFA products are projected [to generate over $500 million in revenue](https://stripe.com/newsroom/news/stripe-named-a-leader-by-gartner). This rapid growth is clear, but a critical question remains: Despite their efforts, Stripe’s billing product is still playing catch-up with more specialized B2B billing solutions ([example 1](https://www.reddit.com/r/stripe/comments/1dzr099/meters_usage_based_billing_aggregation_methods/), [example 2](https://www.reddit.com/r/stripe/comments/1fjqlx4/using_usagebased_pricing_for_saas/), [example 3](https://www.linkedin.com/safety/go?url=https%3A%2F%2Fwww.roastmypricingpage.com%2Fblog%2Fimplementing-usage-based-pricing-with-stripe)).
+
+Source: [Taxjar.com](https://www.taxjar.com/taxjar-and-stripe-tax)
+
+Stripe entered the tax software space by launching Stripe Tax and acquiring TaxJar in 2021. TaxJar was intended to become [a key part of Stripe’s revenue platform](https://stripe.com/newsroom/news/taxjar). However, the two products are still marketed separately, with Stripe Tax positioned as “working better with Stripe Payments.” Meanwhile, specialized players like Avalara, Anrok, and Fonoa continue to thrive, offering solutions that integrate with multiple payment processors.
+
+Pricing Structure: A Double-Edged Sword
+
+Stripe uses a percentage-based pricing strategy across its product offerings. This model has proven effective but offers limited flexibility. Adjusting it could risk disrupting Stripe’s user base and impacting financial metrics—critical considerations as the company prepares for an IPO.
+
+Source: [X](https://x.com/rexsalisbury/status/1844882353983979579)
+
+Source: [X](https://x.com/marckohlbrugge/status/1677046520703598596)
+
+How Open Can Stripe Be?
+
+Stripe is focusing on extended interoperability—allowing products like Stripe Billing and Stripe Radar to work with non-Stripe transactions.
+
+Some key questions:
+
+	•	How far will Stripe go with interoperability?
+	•	Will they connect with competing processors at the request of users?
+	•	Can Stripe balance openness with maintaining the value of its ecosystem?
+
+Source: [X](https://x.com/rexsalisbury/status/1844882353983979579)
+
+Stripe’s success is built on a closed ecosystem of interconnected products. While these products work seamlessly within the Stripe environment, exporting data from Stripe remains challenging ([example](https://www.getlago.com/blog/calculating-stripe-mrr-is-difficult)).
+
+Full deck [here](https://www.linkedin.com/posts/anhthochuong_fundraising-deck-lago-open-source-revenue-activity-7241808137740066817-VFnq?utm_source=share&utm_medium=member_desktop)
+
+We believe Stripe thrived with its closed ecosystem strategy. However, we also see growing demand for an open and transparent approach:
+
+	•	Transparency and openness: Open-source and user-centric.
+	•	Interoperability from day one: Tool-agnostic, with user-driven native integrations.
+	•	Financial software-first: Users own and control their data, with self-hosting options available.
+
+Is it bold to believe that alternatives to Stripe can succeed? Absolutely! But that’s the essence of entrepreneurship.
+
+This version uses Markdown-compliant formatting for GitHub Wiki. You can copy and paste it directly into a GitHub Wiki page, and it will render with proper links and images. Let me know if anything needs further tweaking!
