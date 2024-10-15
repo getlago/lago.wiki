@@ -47,12 +47,68 @@ Stripe also entered the tax software space, launching **Stripe Tax** and acquiri
 
 ![Source: Taxjar.com](https://lh7-rt.googleusercontent.com/docsz/AD_4nXci3zo-jTYam1SQVOCoQVftQOPZaPqw1V3ZSD6t8PPpIbmwGS5U6ov-w1f5khElMg37OVdlPx0cJvjDNsCM3opUGsjq5v0KA1ZRFnhooiB7NIXAtTv-QGA8_OEhyYQ6c4Nl_VQ16O4kMlCP2p03r1CqlyE?key=95R-o0PPO4v_j_nrySM-ew)
 
-### Pricing Structure: A Double-Edged Sword
+# Pricing Structure: A Double-Edged Sword
 
 Stripe is known for pricing its products with a percentage-based cut on revenue, including for software offerings. This strategy hasn’t seen significant changes, likely because it works for both Stripe and its customers. Modifying it could disrupt Stripe’s installed user base and negatively affect financial metrics—something the company would want to avoid ahead of an IPO.
 
-![Source: X](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfU9PwJ-C9fpS1GXs_IG4RPuxNAZjsRFTuwLUhi3OeKbq98QSozEuwUEs4bbSCnZPoMeEz6My_FLePMfAXlP7OtCKvWx_XGeN1V1Z7cdpbyJIn8hXIp2WUPBcK6xXJTjmKe0aXdinQLpsrMH5l-Um2nHXUR?key=95R-o0PPO4v_j_nrySM-ew)
+![Source](X)
 
-![Source: X](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcWjvv7qF3Z2-5bmdQJnAGJ_4zgJgGsVBLCvOP9xBJnQia4XwKI9idBCk4Fs5cDoyy5r-YMkwZsYcyF4LNN6x2eccIHO4GiYGeHB7VNK15MlailsD4bORmaJHSFzInqW9pUfTgaGxxj2cdfABlnQSK4KUvb?key=95R-o0PPO4v_j_nrySM-ew)
+![Source](X)
 
-![Source: X](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeX_xRXNkD9IVWpxH_P0apqGvjYxO5GcUvMGdxazONLyptjZYfrsK6z8TwoarmlUUYkkxNGpIYn3A0k2A1OLgZvIAFr_ux-5AEqXEz7CZGyZAtI5RvHLJC0pbIE6IkhZPYBWhp5VL-Fpi46wzbqs0nk
+![Source](X)
+
+## How Open Can Stripe Be?
+
+A recent focus for Stripe has been “extended interoperability”—allowing products like Stripe Billing and Stripe Radar to work with non-Stripe transactions. However, questions arise:
+
+- How far will Stripe go with interoperability?
+- Will they connect with processors requested by users, even if those processors are direct competitors?
+- Can Stripe balance openness with maintaining the value of its ecosystem without cannibalizing revenue?
+
+![Source](X)
+
+Stripe’s success is built on a closed ecosystem of interconnected products centered around payments. While these products work seamlessly within the Stripe environment, exporting data out of Stripe can be challenging. This raises concerns about how transparent and open they can be, especially when their users’ interests conflict with their own.
+
+Here’s a slide from our Series A deck. While I’m an ex-McKinsey consultant (and not a fan of building slides, building companies is much more fun :) ), the design is simple because we weren’t actively fundraising at the time ([full deck here](link-to-full-deck)).
+
+We believe Stripe succeeded with its closed ecosystem strategy—a model that comes with trade-offs but undoubtedly fueled its growth. That said, we also see demand for an open and transparent approach:
+
+- Transparency and openness: Open-source and user-centric.
+- Interoperability from day one: Lago is tool-agnostic, allowing anyone to build connectors and prioritizing native integrations based on user requests.
+- Financial software-first: Users own and control their data, with the option to self-host instead of paying for Stripe Data Pipeline.
+
+Is it bold, maybe even a bit crazy, to think alternatives to Stripe can succeed? Probably. But that’s the essence of entrepreneurship!
+
+## Closing Thoughts
+
+Last but not least, Stripe keeps announcing “extended interoperability”: meaning Stripe Billing and Stripe Radar can now be used with “non-Stripe transactions.” 
+
+How far can they go on interoperability? Will they prioritize interoperability with processors that are asked by their user base, even if that means connecting with direct competitors? Can they still maintain their value and avoid revenue cannibalization? How transparent and open can this be when their users and their own interests are conflicting?
+
+To reiterate, Stripe’s success was built out of a closed ecosystem of “compound products” that revolved around their payment product. Even getting revenue data out of the Stripe ecosystem is painful, but the Stripe products work seamlessly together.
+
+Here’s a slide we used in our series A deck. I’m an ex-McKinsey but hate making slides, and we were not actively raising, so the design is simplistic.
+
+We simply believe Stripe “won” through their “closed ecosystem” strategy—that, as any strategy has pros and cons, definitely made Stripe successful. We also strongly believe there’s demand for a more open and transparent approach.
+
+An approach that:
+
+- Is as transparent and open as possible: with open-source
+- Emphasizes interoperability from day one - Lago is agnostic to adjacent tools; anyone can build connectors, and we prioritize native integrations based on users’ requests.
+- Starts with financial software, not payments, and lets users own their own data, even host it if they want to (versus making them pay for Stripe Data Pipeline).
+
+Is it bold and a bit crazy to think alternatives can exist, when Stripe won? Probably, but that’s what entrepreneurship is all about!
+
+## The Bigger Question
+
+The question is: can Stripe build a “best of breed” software product, or are their products just riding the wave opened by “Stripe Payments”? 
+
+Historically, Stripe's products like Stripe Billing only worked with Stripe Payments, meaning customers couldn't use them with other processors like Adyen or RazorPay. However, recent announcements indicate that Stripe will now allow some core products to integrate with other payment providers.
+
+This is a bold move to reposition Stripe as a **financial software company**, leveraging the trust and network it has built over the years. The decision to enter the software market makes business sense, but it also raises questions about execution.
+
+For example, Stripe Billing was designed to work seamlessly with Stripe Payments. Now, it will need to function just as well with competing processors like Adyen. Similarly, Stripe Tax, their tax management software may face challenges in adapting to different payment processors since it was built around Stripe’s payment data. There’s also a risk that offering modularity could lead to customers churning away from their own payment product (which is the least differentiated and the most sensitive to pricing).
+
+The bigger question is therefore: how open can Stripe be? 
+
+Can they still maintain their value and avoid revenue cannibalization? Stripe’s success was built out of a closed ecosystem of “compound products” that revolved around their payment products. Even getting revenue data out of the Stripe ecosystem is painful. How will it compete with specialized software companies that have always been open to multiple payment processors, and flexed the go-to-market muscle on selling financial software itself, not selling software as a byproduct of Stripe Payments?
