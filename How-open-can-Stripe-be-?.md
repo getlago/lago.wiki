@@ -1,6 +1,8 @@
 In 2014, tasked with replacing a payment stack at a Paris-based startup, I found it surprisingly hard to evaluate payment processors due to unclear info and technical challenges. We eventually chose Stripe, even though it was brand new in Europe, thanks to its clear pricing, easy developer adoption, and straightforward documentation. Despite initial skepticism, Stripe is now a highly respected brand in tech and beyond. The key question now is how much of the financial stack Stripe will dominate going forward. Here’s a brief look at the key ingredients behind an outlier’s success.
 
-## Disclaimer
+## Why Stripe Won
+
+_Disclaimer_
 
 I’m not a fan of “overnight success stories” because they overlook the hard work, resilience, and persistence involved. Stripe worked tirelessly to build a complete product, overcome trust issues, and navigate regulations—especially challenging when handling money flows.
 
