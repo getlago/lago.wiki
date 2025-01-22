@@ -67,7 +67,7 @@ touch ./api/config/master.key
 - Start your local environment
 ```shell
 lago up -d db redis traefik mailhog clickhouse
-lago up front api api-worker api-clock pdf
+lago up front api api-worker api-clock pdf api-events-worker api-webhook-worker api-pdfs-worker api-billing-worker
 ```
 
 - Start enjoying your local Lago at https://app.lago.dev
