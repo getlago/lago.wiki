@@ -76,11 +76,11 @@ lago up front api api-worker api-clock pdf
 
 ### Environment Variables
 
-Docker services will rely on `.env.default` to find all the necessary env variable. You can override any variable in `.env.development`. 
+Docker services will rely on `.env.development.default` to find all the necessary env variable. You can override any variable in `.env.development`. 
 
 Example: If you want to disable Clickhouse, you can set `LAGO_CLICKHOUSE_ENABLED=false` in your `.env.development`, which will override the default value set in `.env.default`
 
-NOTE: `.env.default` is version with git but `.env.development` is ignored.
+NOTE: `.env.development.default` is version with git but `.env.development` is ignored.
 
 If you have defined env variable in your shell (like `.zshrc`), you can't use `ENV_VAR=${ENV_VAR_FROM_SHELL} anymore. The docker .env files are not interpolated so make sure all values are final.
 
