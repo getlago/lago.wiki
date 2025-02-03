@@ -67,26 +67,47 @@ touch ./api/config/master.key
 - Start your local environment
 ```shell
 lago up -d db redis traefik mailhog clickhouse
-lago up front api api-worker api-clock pdf api-events-worker api-webhook-worker api-pdfs-worker api-billing-worker
+lago up front api api-worker api-clock pdf
 ```
 
 - Start enjoying your local Lago at https://app.lago.dev
 
 - Start the Rails console with `lago exec api bin/rails console`
 
+### Environment Variables
+
+Docker services will rely on `.env.default` to find all the necessary env variable. You can override any variable in `.env.development`. 
+
+Example: If you want to disable Clickhouse, you can set `LAGO_CLICKHOUSE_ENABLED=false` in your `.env.development`, which will override the default value set in `.env.default`
+
+NOTE: `.env.default` is version with git but `.env.development` is ignored.
+
+If you have defined env variable in your shell (like `.zshrc`), you can't use `ENV_VAR=${ENV_VAR_FROM_SHELL} anymore. The docker .env files are not interpolated so make sure all values are final.
+
 ### Seeding your DB
 
-To ensure your own user is created when starting the app, define the following vars to your `./api/.env` file:
+To ensure your own user is created when starting the app, define the following vars to your `./.env.development` file:
 
 ```
 LAGO_CREATE_ORG=true
 LAGO_ORG_USER_EMAIL=your-email@example.com
 LAGO_ORG_USER_PASSWORD=password
 LAGO_ORG_NAME=Acme
-LAGO_ORG_API_KEY=<THE GENERATED LICENSE KEY> # Use the license server guide to generate the key.
+LAGO_ORG_API_KEY=lago_key_1234567890
 ```
 
 If you want to execute all the seeders in `./api/db/seeders/` run `lago exec api bin/rails db:seed`
+
+## Dedicated queue
+
+Lago can define dedicated queues for certain jobs. This is controlled with env variables like `SIDEKIQ_EVENTS` for instance.
+If you enable a dedicated queue in .env.development, make sure to run the associated queue worker.
+
+```bash
+# If SIDEKIQ_EVENTS=true
+# Run:
+lago api-events-worker
+```
 
 ## Setup license service
 
