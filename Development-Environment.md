@@ -58,6 +58,7 @@ mkcert -cert-file lago.dev.pem -key-file lago.dev-key.pem lago.dev "*.lago.dev"
 - Setup API
 
 ```shell
+cd $LAGO_PATH
 cp ./api/.env.dist ./api/.env
 touch ./api/config/master.key
 ```
