@@ -31,7 +31,7 @@ cd lago
 
 # If you're not using bash, replace .bashrc with your shell rc, ei: ~/.zshrc
 echo "export LAGO_PATH=${PWD}" >> ~/.bashrc
-echo 'alias lago="docker-compose -f $LAGO_PATH/docker-compose.dev.yml"' >> ~/.bashrc
+echo 'alias lago="docker compose -f $LAGO_PATH/docker-compose.dev.yml"' >> ~/.bashrc
 source ~/.bashrc
 ```
 
