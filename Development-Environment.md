@@ -276,7 +276,7 @@ To access the Mailhog web interface, you can use the following URL: <https://mai
 
 We rely on [Webhook tester](https://github.com/tarampampam/webhook-tester) to test webhooks locally.
 
-The seeds create a webhook endpoint with the following URL: <https://webhook/11111111-2222-3333-4444-555555555555>.
+The seeds create a webhook endpoint with the following URL: <http://webhook/11111111-2222-3333-4444-555555555555>.
 
 Requests sent to this URL will be logged in the Webhook tester web interface: <https://webhook.lago.dev/s/11111111-2222-3333-4444-555555555555>.
 
