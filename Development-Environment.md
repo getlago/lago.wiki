@@ -100,6 +100,7 @@ To make it work:
     127.0.0.1 pdf.lago.dev
     127.0.0.1 license.lago.dev
     127.0.0.1 mail.lago.dev
+    127.0.0.1 webhook.lago.dev
     ```
 
 ### Configuring the API
@@ -115,7 +116,7 @@ touch ./api/config/master.key
 Start the dependencies (DB, Redis, Traefik, Mailhog, Clickhouse) via:
 
 ```shell
-lago up -d db redis traefik mailhog clickhouse
+lago up -d db redis traefik mailhog clickhouse webhook
 ```
 
 Then start the default services (Front, API, API worker, Clock (CRON)):
@@ -264,6 +265,20 @@ To pull the latest changes from the submodules, run:
 ```shell
 git pull --recurse-submodules
 ```
+
+### Emails
+
+We rely on [Mailhog](https://github.com/mailhog/MailHog) to test emails locally.
+
+To access the Mailhog web interface, you can use the following URL: <https://mail.lago.dev>.
+
+### Webhooks
+
+We rely on [Webhook tester](https://github.com/tarampampam/webhook-tester) to test webhooks locally.
+
+The seeds create a webhook endpoint with the following URL: <https://webhook/11111111-2222-3333-4444-555555555555>.
+
+Requests sent to this URL will be logged in the Webhook tester web interface: <https://webhook.lago.dev/s/11111111-2222-3333-4444-555555555555>.
 
 ## Setup license service
 
