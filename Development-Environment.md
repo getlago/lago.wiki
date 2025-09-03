@@ -116,7 +116,7 @@ touch ./api/config/master.key
 Start the dependencies (DB, Redis, Traefik, Mailhog, Clickhouse) via:
 
 ```shell
-lago up -d db redis traefik mailhog clickhouse webhook
+lago up -d --wait db redis traefik mailhog clickhouse webhook
 ```
 
 Then start the default services (Front, API, API worker, Clock (CRON)):
@@ -130,7 +130,7 @@ You can now access your local Lago at <https://app.lago.dev>.
 Once everything is running fine, you can run the services in detached mode:
 
 ```shell
-lago up -d front api api-worker api-clock
+lago up -d --wait front api api-worker api-clock
 ```
 
 ### Arbitrary commands
@@ -140,9 +140,9 @@ Since `lago` is an alias for `docker compose`, you can run arbitrary commands us
 For instance, to start the Rails console or run migrations, run:
 
 ```shell
-lago exec api bin/rails console
+lago exec api bundle exec rails console
 # or
-lago exec api bin/rails db:migrate
+lago exec api bundle exec rails db:migrate
 ```
 
 ### Environment Variables
@@ -192,7 +192,7 @@ lago config --services | grep 'worker'
 Before running tests, you'll need to create the test database:
 
 ```shell
-lago exec -e RAILS_ENV=test api bin/rails db:create
+lago exec -e LAGO_DISABLE_SCHEMA_DUMP=true -e RAILS_ENV=test api bundle exec rails db:create db:migrate
 ```
 
 ### Running tests automatically
