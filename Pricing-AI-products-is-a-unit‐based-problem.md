@@ -61,11 +61,9 @@ When it comes to AI pricing, there are primarily two types of tiering: model tie
 
 ## Model Tiering
 
-For companies like Mistral or [[Together.ai](http://together.ai/)](http://Together.ai), pricing based on tokens requires model tiers. Some models are more expensive to run than others. As a result, token rates need to be adjusted accordingly. 
+For companies like Mistral AI and Groq, pricing based on tokens requires model tiers. Some models are more expensive to run than others. As a result, token rates need to be adjusted accordingly. 
 
-[Together.ai](http://together.ai/), for instance, offers a 4x spread on token rate depending on the model size, spanning from $0.20 / 1M tokens to $0.90 / 1M tokens. 
-
-<img width="1436" alt="Screenshot 2024-04-17 at 7 11 12 PM" src="https://github.com/getlago/lago/assets/85290767/05dfd5fd-8b24-41a9-920c-00df01d4aaab">
+[Mistral AI](http://mistral.ai/), for instance, offers a 4x spread on token rate depending on the model size, spanning from $0.1 / 1M tokens to $2 / 1M tokens. 
 
 
 Some customers might use *multiple* models. Accordingly, their billing should have multiple line-items, each with a different token rate. 
