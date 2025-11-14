@@ -61,7 +61,7 @@ When it comes to AI pricing, there are primarily two types of tiering: model tie
 
 ## Model Tiering
 
-For companies like Mistral AI and Groq, pricing based on tokens requires model tiers. Some models are more expensive to run than others. As a result, token rates need to be adjusted accordingly. 
+For companies like Groq and Mistral AI, pricing based on tokens requires model tiers. Some models are more expensive to run than others. As a result, token rates need to be adjusted accordingly. 
 
 [Mistral AI](http://mistral.ai/), for instance, offers a 4x spread on token rate depending on the model size, spanning from $0.1 / 1M tokens to $2 / 1M tokens. 
 
