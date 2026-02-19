@@ -232,36 +232,36 @@ We recommend running the linter automatically when you save a file using your ed
 
 We rely on Git submodules to manage the [API](https://github.com/getlago/lago-api) and [Front](https://github.com/getlago/lago-front) repositories. Check the [Git submodules documentation](https://git-scm.com/book/en/v2/Git-Tools-Submodules) for more information.
 
-## Running Multiple Frontends in Parallel
+### Running Multiple Frontends in Parallel
 
 The `lago-worktree` script lets you run isolated frontend instances side-by-side using git worktrees. Each worktree gets its own branch, Docker container, and port — only the **front** (and optionally the **API**) run in a separate container, while everything else (database, Redis, Redpanda, PDF service, etc.) is shared with the main stack.
 
 This is especially useful for **AI-assisted development**: you can spin up parallel worktrees and let multiple AI agents (Claude Code, Cursor, etc.) work on different tickets simultaneously, each in its own isolated environment other then the main branch.
 
-### Setup
+#### Setup
 
-### Prerequisites
+#### Prerequisites
 
 - The main Lago stack must be running (`lago up -d`)
 - Docker and `pnpm` installed
 
-### Quick Start
+#### Quick Start
 
 ```bash
 # Create a worktree and start it (front only, shares the main API)
-lago-worktree create LAGO-0001
+lago-worktree create TASK-0001
 
 # Create a worktree with a dedicated API container too
-lago-worktree create LAGO-0001 --from-api=main
+lago-worktree create TASK-0001 --from-api=main
 
 # Branch off a specific front branch instead of main
-lago-worktree create LAGO-0001 --from-front=feat/ui
+lago-worktree create TASK-0001 --from-front=feat/ui
 
 # Both custom bases
 lago-worktree create LAGO-0001 --from-front=feat/ui --from-api=feat/endpoint
 ```
 
-### Commands
+#### Commands
 
 | Command                                                     | Description                                          |
 | ----------------------------------------------------------- | ---------------------------------------------------- |
@@ -272,7 +272,7 @@ lago-worktree create LAGO-0001 --from-front=feat/ui --from-api=feat/endpoint
 | `exec <name> <cmd...>`                                      | Run an arbitrary command inside the front container  |
 | `ps`                                                        | List all worktree instances with status and ports    |
 
-### How It Works
+#### How It Works
 
 - **Front ports** are auto-assigned and auto-incremented starting from `3001` (`3001`, `3002`, `3003`, ...).
 - **API ports** (when using `--from-api`) are auto-assigned and auto-incremented starting from `4001` (`4001`, `4002`, `4003`, ...).
