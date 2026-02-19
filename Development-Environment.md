@@ -232,6 +232,74 @@ We recommend running the linter automatically when you save a file using your ed
 
 We rely on Git submodules to manage the [API](https://github.com/getlago/lago-api) and [Front](https://github.com/getlago/lago-front) repositories. Check the [Git submodules documentation](https://git-scm.com/book/en/v2/Git-Tools-Submodules) for more information.
 
+## Running Multiple Frontends in Parallel
+
+The `lago-worktree` script lets you run isolated frontend instances side-by-side using git worktrees. Each worktree gets its own branch, Docker container, and port — only the **front** (and optionally the **API**) run in a separate container, while everything else (database, Redis, Redpanda, PDF service, etc.) is shared with the main stack.
+
+This is especially useful for **AI-assisted development**: you can spin up parallel worktrees and let multiple AI agents (Claude Code, Cursor, etc.) work on different tickets simultaneously, each in its own isolated environment other then the main branch.
+
+### Setup
+
+### Prerequisites
+
+- The main Lago stack must be running (`lago up -d`)
+- Docker and `pnpm` installed
+
+### Quick Start
+
+```bash
+# Create a worktree and start it (front only, shares the main API)
+lago-worktree create LAGO-0001
+
+# Create a worktree with a dedicated API container too
+lago-worktree create LAGO-0001 --from-api=main
+
+# Branch off a specific front branch instead of main
+lago-worktree create LAGO-0001 --from-front=feat/ui
+
+# Both custom bases
+lago-worktree create LAGO-0001 --from-front=feat/ui --from-api=feat/endpoint
+```
+
+### Commands
+
+| Command                                                     | Description                                          |
+| ----------------------------------------------------------- | ---------------------------------------------------- |
+| `create <branch> [--from-front=<base>] [--from-api=<base>]` | Create worktree(s) and start containers              |
+| `up <name>`                                                 | Start an existing (stopped) worktree                 |
+| `down <name>`                                               | Stop containers and free the port                    |
+| `destroy <name>`                                            | Stop containers **and delete** the worktree + branch |
+| `exec <name> <cmd...>`                                      | Run an arbitrary command inside the front container  |
+| `ps`                                                        | List all worktree instances with status and ports    |
+
+### How It Works
+
+- **Front ports** are auto-assigned and auto-incremented starting from `3001` (`3001`, `3002`, `3003`, ...).
+- **API ports** (when using `--from-api`) are auto-assigned and auto-incremented starting from `4001` (`4001`, `4002`, `4003`, ...).
+- Each worktree container joins the shared `lago_dev_default` Docker network, so it can reach the database, Redis, and other services from the main stack.
+- Without `--from-api`, the front proxies API calls to the shared main API on port `3000`.
+
+### Example Workflow
+
+```bash
+# 1. Start working on a ticket
+lago-worktree create TASK-1234
+
+# 2. Open http://localhost:3001 in the browser
+
+# 3. Check running instances
+lago-worktree ps
+
+# 4. Stop when done for the day
+lago-worktree down TASK-1234
+
+# 5. Resume later
+lago-worktree up TASK-1234
+
+# 6. No longer needed or merged into main — clean up everything
+lago-worktree destroy TASK-1234
+```
+
 ### Working on a submodule
 
 Simply go in the submodule directory and checkout a new branch:
