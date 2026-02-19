@@ -49,6 +49,7 @@ You'll need to export the `LAGO_PATH` environment variable and add the `lago` al
   ```shell
   echo "export LAGO_PATH=${PWD}" >> ~/.bashrc
   echo 'alias lago="docker compose -f $LAGO_PATH/docker-compose.dev.yml"' >> ~/.bashrc
+  echo 'alias lago-worktree="$LAGO_PATH/front/scripts/lago-worktree.sh"' >> ~/.bashrc
   source ~/.bashrc
   ```
 
@@ -57,6 +58,7 @@ You'll need to export the `LAGO_PATH` environment variable and add the `lago` al
   ```shell
   echo "export LAGO_PATH=${PWD}" >> ~/.zshrc
   echo 'alias lago="docker compose -f $LAGO_PATH/docker-compose.dev.yml"' >> ~/.zshrc
+  echo 'alias lago-worktree="$LAGO_PATH/front/scripts/lago-worktree.sh"' >> ~/.zshrc
   source ~/.zshrc
   ```
 
@@ -65,6 +67,7 @@ You'll need to export the `LAGO_PATH` environment variable and add the `lago` al
   ```shell
   echo "setenv LAGO_PATH $PWD" >> ~/.config/fish/config.fish
   echo 'alias lago="docker compose -f $LAGO_PATH/docker-compose.dev.yml"' >> ~/.config/fish/config.fish
+  echo 'alias lago-worktree="$LAGO_PATH/front/scripts/lago-worktree.sh"' >> ~/.config/fish/config.fish
   source ~/.config/fish/config.fish
   ```
 
