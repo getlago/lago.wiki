@@ -1,4 +1,3 @@
-  |  
 -- | --
 Founded | 2016
 ARR April 2024 | ~$2.7M
