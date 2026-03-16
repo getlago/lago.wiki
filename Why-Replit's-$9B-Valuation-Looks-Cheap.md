@@ -1,12 +1,13 @@
+ 
 | | |
 |---|---|
-Founded | 2016
-ARR April 2024 | ~$2.7M
-ARR mid-2025 | ~$100M
-Revenue 2025 | ~$240M
-Users | 40M+
-Paying customers | ~150K
-Latest valuation | $9B (March 2026 Series D)
+| **Founded** | **2016** |
+| **ARR April 2024** | **~$2.7M** |
+| **ARR mid-2025** | **~$100M** |
+| **Revenue 2025** | **~$240M** |
+| **Users** | **40M+** |
+| **Paying customers** | **~150K** |
+| **Latest valuation** | **$9B (March 2026 Series D)** |
 
 
 <p><em>Bias check: I'm a YC founder myself, and I have a soft spot for pivot stories. We use Replit at Lago and love it. Lago is a billing infrastructure company, so yes, I spend too much time thinking about how platforms monetize.</em></p>
