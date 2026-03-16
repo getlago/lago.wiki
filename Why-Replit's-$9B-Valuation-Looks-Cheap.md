@@ -1,5 +1,3 @@
-<html><head></head><body><h1>Why Replit's $9B Valuation Looks Cheap</h1>
-
   |  
 -- | --
 Founded | 2016
