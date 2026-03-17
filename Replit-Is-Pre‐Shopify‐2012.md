@@ -1,4 +1,4 @@
-*Disclosure: I'm a YC founder. We use Replit at Lago. I think about platform monetization too much.*
+*Disclosure: I'm a YC founder. We use Replit at Lago. I think about platform monetization a lot.*
 
 $9B on $240M revenue is a 37x multiple. Brutal by SaaS standards. The bet isn't that Replit becomes a better SaaS company. It's that Replit becomes something else entirely.
 
