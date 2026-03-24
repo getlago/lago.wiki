@@ -1,6 +1,6 @@
 *Disclosure: I run Lago, an open-source billing engine. I'm on Claude Code and ChatGPT daily. I've used Cowork since its January launch.*
 
-## The room where it happened
+## Cyber psychosis
 
 Last week I was at a CEO gathering organized by our lead investor. Series A to Series D founders. Different industries, different stages, different problems. Every single one was on Claude Code.
 
