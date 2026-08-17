@@ -1,5 +1,3 @@
-# With OpenRouter, is Stripe becoming the Amazon of AI?
-
 Stripe has reportedly agreed to buy OpenRouter for more than $7 billion. Stripe has not confirmed the deal. [Bloomberg reported it as finalized](https://www.bloomberg.com/news/articles/2026-08-16/stripe-nears-deal-to-buy-ai-firm-openrouter-for-over-7-billion), and [TechCrunch reported the same figure](https://techcrunch.com/2026/08/16/stripe-will-reportedly-acquire-ai-gateway-startup-openrouter-for-7b/).
 
 The price looks absurd if OpenRouter is an API proxy. It makes more sense if Stripe sees the beginnings of Amazon Marketplace for AI inference.
